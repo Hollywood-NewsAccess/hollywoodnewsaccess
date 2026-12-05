@@ -2,6 +2,22 @@
   "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
   "articles": [
     {
+      "title": "Hollywood Celebrity Publicist Terry Bryant Unveils Seven-Book Series on Fame, AI and Ownership Wealth",
+      "dek": "Seven books on fame, AI and ownership wealth from Hollywood celebrity publicist Terry Bryant. Six are out now; the finale is under wraps.",
+      "url": "terry-bryant-seven-book-series-press-release.html",
+      "section": "celebrity",
+      "tag": "Press Release",
+      "byline": "Press release · PR STARPOWER Publishing",
+      "date": "2026-12-04",
+      "image": "img/books-2026/hollywood-now-card.jpg",
+      "photo_author": "PR STARPOWER Publishing",
+      "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
+      "no_lede": true,
+      "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
+      "disclosure": "Hollywood News Access is part of the same media group as PR STARPOWER.",
+      "revenue_angle": "Terry Bryant book series: drives $9.99 ebook sales via prstarpower.com."
+    },
+    {
       "title": "BREAKING: Sheriff's Investigation Finds No Stabbing at Jamie Foxx's SKVLK Fest",
       "dek": "It's official. Ventura County detectives say the teen at Anelise's 18th birthday festival \"was not assaulted with a knife.\" Read the full press release. Did you believe the stabbing story?",
       "url": "skvlk-fest-2026-sheriff-no-stabbing-official-release.html",
