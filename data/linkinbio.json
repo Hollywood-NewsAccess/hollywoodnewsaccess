@@ -1,0 +1,40 @@
+{
+ "name": "Hollywood News Access",
+ "short": "HOLLYWOOD NEWS ACCESS",
+ "mono": "HNA",
+ "domain": "hollywoodnewsaccess.com",
+ "logo": "",
+ "tagline": "Celebrity news, red carpets, music, TV and movies, straight from Hollywood.",
+ "colors": {
+  "bg": "#0A0908",
+  "ink": "#F4EFE6",
+  "muted": "#A39E94",
+  "line": "#2A2826",
+  "accent": "#D4AF6A"
+ },
+ "out": "docs/linkinbio.html",
+ "buttons": [
+  {
+   "label": "Today's celebrity news",
+   "url": "index.html"
+  },
+  {
+   "label": "Send us a tip",
+   "url": "https://ig.me/m/hollywoodnewsaccess"
+  },
+  {
+   "label": "Advertise with us",
+   "url": "advertise.html"
+  },
+  {
+   "label": "Books by Terry Bryant",
+   "url": "https://prstarpower.com/books.html"
+  }
+ ],
+ "social": {
+  "instagram": "https://www.instagram.com/hollywoodnewsaccess/",
+  "facebook": "https://www.facebook.com/Hollywoodnewsaccess",
+  "youtube": "https://www.youtube.com/@hollywoodnewsaccess"
+ },
+ "max": 24
+}
