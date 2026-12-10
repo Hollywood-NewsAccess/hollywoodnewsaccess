@@ -19,16 +19,16 @@
    "url": "index.html"
   },
   {
+   "label": "Shop Hollywood News Access",
+   "url": "shop.html"
+  },
+  {
    "label": "Send us a tip",
    "url": "https://ig.me/m/hollywoodnewsaccess"
   },
   {
    "label": "Advertise with us",
    "url": "advertise.html"
-  },
-  {
-   "label": "Books by Terry Bryant",
-   "url": "https://prstarpower.com/books.html"
   }
  ],
  "social": {
@@ -36,5 +36,24 @@
   "facebook": "https://www.facebook.com/Hollywoodnewsaccess",
   "youtube": "https://www.youtube.com/@hollywoodnewsaccess"
  },
- "max": 24
+ "max": 24,
+ "shop": {
+  "out": "docs/shop.html",
+  "pitch": "Red carpet energy, off the carpet. The first Hollywood News Access drop is coming.",
+  "coming": [
+   "Red carpet tees",
+   "Hoodies",
+   "Caps",
+   "Totes",
+   "Hollywood News Access Publishing",
+   "Award-season capsules"
+  ],
+  "now": [
+   {
+    "label": "Advertise on Hollywood News Access",
+    "url": "advertise.html"
+   }
+  ],
+  "alert": "https://www.instagram.com/hollywoodnewsaccess/"
+ }
 }
