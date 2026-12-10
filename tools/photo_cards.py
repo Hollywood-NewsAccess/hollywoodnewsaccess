@@ -1,0 +1,56 @@
+"""Photo cards: every social card carries a real, licensed photo (Terry, Dec 10 2026:
+never post a text-only card). Reads data/photo-cards.json, pulls each Commons photo,
+refuses anything not clearly free, builds a branded 1080x1350 card, credits the photographer."""
+import json, re, io, sys, html, textwrap, urllib.request, urllib.parse
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+UA = {"User-Agent": "PRSTARPOWER-photo-cards/1.0 (info@prstarpower.com)"}
+def get(url):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+def strip(s): return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+def font(bold, size):
+    for p in (["/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"] if bold
+              else ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]):
+        try: return ImageFont.truetype(p, size)
+        except OSError: pass
+    return ImageFont.load_default()
+jobs = json.load(open("data/photo-cards.json"))["cards"]
+for j in jobs:
+    if j.get("done"): continue
+    q = urllib.parse.urlencode({"action": "query", "titles": "File:" + j["commons_file"], "prop": "imageinfo",
+         "iiprop": "url|extmetadata", "iiurlwidth": 1600, "format": "json"})
+    page = list(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values())[0]
+    ii = page["imageinfo"][0]; ex = ii.get("extmetadata", {})
+    lic = strip(ex.get("LicenseShortName", {}).get("value"))
+    author = strip(ex.get("Artist", {}).get("value")) or strip(ex.get("Credit", {}).get("value"))
+    if not lic or not author or re.search(r"fair use|non-?free|copyright", lic, re.I):
+        print("SKIP not clearly free:", j["commons_file"], lic); continue
+    img = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii.get("thumburl") or ii["url"])))).convert("RGB")
+    W, H = 1080, 1350
+    img = ImageOps.fit(img, (W, H), centering=(0.5, j.get("focus_y", 0.3)))
+    # dark fade on the lower half only, so faces stay clean
+    fade = Image.new("L", (1, H))
+    for y in range(H): fade.putpixel((0, y), int(max(0, min(255, (y - H * 0.45) / (H * 0.4) * 235))))
+    img.paste(Image.new("RGB", (W, H), j["bg"]), (0, 0), fade.resize((W, H)))
+    d = ImageDraw.Draw(img); acc = j["accent"]
+    d.rectangle([0, 0, W, 12], fill=acc)
+    d.rectangle([48, 48, 48 + 20 + d.textlength(j["brand"].upper(), font(True, 40)), 104], fill=j["bg"])
+    d.text((58, 52), j["brand"].upper(), font=font(True, 40), fill=acc)
+    lines = textwrap.wrap(j["headline"], 24)[:3]
+    y = H - 190 - len(lines) * 78
+    d.text((60, y - 52), j["kicker"].upper(), font=font(True, 32), fill=acc)
+    for l in lines: d.text((60, y), l, font=font(True, 68), fill="white"); y += 78
+    d.rectangle([60, H - 120, W - 60, H - 117], fill=acc)
+    d.text((60, H - 100), j["domain"], font=font(False, 34), fill="white")
+    cred = "Photo: %s / %s via Wikimedia Commons" % (author[:48], lic)
+    d.text((60, H - 50), cred, font=font(False, 20), fill="#CCCCCC")
+    img.save(j["out"], quality=90)
+    credit_html = 'Photo: %s, %s, via <a href="%s" target="_blank" rel="noopener">Wikimedia Commons</a>.' % (
+        html.escape(author), html.escape(lic), html.escape(strip(ex.get("DescriptionUrl", {}).get("value")) or ii["descriptionurl"]))
+    for f in j.get("pages", []):
+        plain = "Photo: %s, %s, via Wikimedia Commons" % (author, lic)
+        s = open(f, encoding="utf-8").read().replace("PHOTO_CREDIT_PENDING", plain if f.endswith(".json") else credit_html)
+        open(f, "w", encoding="utf-8").write(s)
+    j["done"] = True; j["credit"] = "%s, %s" % (author, lic)
+    print("CARD", j["out"], "|", j["credit"])
+json.dump({"_note": "Photo cards robot. Add a job; push; the card is built in Actions.", "cards": jobs},
+          open("data/photo-cards.json", "w"), indent=1, ensure_ascii=False)
