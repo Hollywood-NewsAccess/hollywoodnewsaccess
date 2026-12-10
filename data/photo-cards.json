@@ -16,6 +16,20 @@
    ],
    "done": true,
    "credit": "Emma, CC BY-SA 2.0"
+  },
+  {
+   "commons_file": "Zendaya_-_2019_by_Glenn_Francis.jpg",
+   "out": "docs/img/golden-globes-2027-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Awards · Golden Globes 2027",
+   "headline": "Zendaya, Florence Pugh & Harrison Ford are in. The Odyssey leads.",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/golden-globes-2027-nominations-zendaya-florence-pugh-the-odyssey.html"
+   ]
   }
  ]
 }

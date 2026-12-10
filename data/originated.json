@@ -2,6 +2,21 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Golden Globes 2027: Zendaya, Florence Pugh and Harrison Ford Are In, and ‘The Odyssey’ Leads With Nine Nods",
+   "dek": "The 84th Golden Globes are Sunday, Jan. 10, and the race is on. Here are the stars fans are talking about, the big snub, and how to watch. Who is your pick?",
+   "url": "golden-globes-2027-nominations-zendaya-florence-pugh-the-odyssey.html",
+   "section": "celebrity",
+   "tag": "Awards",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-10",
+   "image": "img/golden-globes-2027-photo-card.jpg",
+   "photo_author": "Wikimedia Commons (credited on card)",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (\"all hands\" site update, Dec 10 2026)",
+   "disclosure": "",
+   "embargo": ""
+  },
+  {
    "title": "Terry Bryant Releases ‘Money Hunter Pro Toolkit,’ Done-for-You Pitch Templates for Creators, Brands and Event Producers",
    "dek": "Book six of the Hollywood Now series is the working companion to The Money Hunter Playbook: the exact words and worksheets to start getting paid.",
    "url": "pr-terry-bryant-money-hunter-pro-toolkit.html",
