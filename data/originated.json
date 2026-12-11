@@ -9,12 +9,13 @@
    "tag": "Awards",
    "byline": "Hollywood News Access",
    "date": "2026-12-10",
-   "image": "img/golden-globes-2027-photo-card.jpg",
+   "image": "img/golden-globes-2027-photo-web.jpg",
    "photo_author": "Wikimedia Commons (credited on card)",
    "photo_licence": "Free licence via Wikimedia Commons",
    "signed_off_by": "Terry Bryant (\"all hands\" site update, Dec 10 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/golden-globes-2027-photo-card.jpg"
   },
   {
    "title": "Terry Bryant Releases ‘Money Hunter Pro Toolkit,’ Done-for-You Pitch Templates for Creators, Brands and Event Producers",
@@ -24,12 +25,13 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-10",
-   "image": "img/books-2026/money-hunter-pro-toolkit-card.jpg",
+   "image": "img/books-2026/money-hunter-pro-toolkit-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/books-2026/money-hunter-pro-toolkit-card.jpg"
   },
   {
    "title": "In ‘The AI Money Hunter Playbook,’ Terry Bryant Maps Where the Money in Artificial Intelligence Is Going",
@@ -39,12 +41,13 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-10",
-   "image": "img/books-2026/the-ai-money-hunter-card.jpg",
+   "image": "img/books-2026/the-ai-money-hunter-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/books-2026/the-ai-money-hunter-card.jpg"
   },
   {
    "title": "Terry Bryant’s ‘The Money Hunter Playbook’ Shows Creators How to Find Every Dollar in What They Make",
@@ -54,12 +57,13 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-10",
-   "image": "img/books-2026/the-money-hunter-playbook-card.jpg",
+   "image": "img/books-2026/the-money-hunter-playbook-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/books-2026/the-money-hunter-playbook-card.jpg"
   },
   {
    "title": "Terry Bryant Charts the Royalties, Masters and Licensing Behind Entertainment’s ‘Forever Money’",
@@ -69,12 +73,13 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-10",
-   "image": "img/books-2026/the-forever-money-map-card.jpg",
+   "image": "img/books-2026/the-forever-money-map-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/books-2026/the-forever-money-map-card.jpg"
   },
   {
    "title": "Terry Bryant’s ‘Digital Hollywood Now’ Takes Readers Inside the AI Arms Race Rewriting Hollywood",
@@ -84,12 +89,13 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-10",
-   "image": "img/books-2026/digital-hollywood-now-card.jpg",
+   "image": "img/books-2026/digital-hollywood-now-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/books-2026/digital-hollywood-now-card.jpg"
   },
   {
    "title": "Hollywood Celebrity Publicist Terry Bryant Releases ‘Hollywood Now: The AI Era,’ an Insider’s Map to Getting Cast, Signed and Seen",
@@ -99,18 +105,19 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-10",
-   "image": "img/books-2026/hollywood-now-card.jpg",
+   "image": "img/books-2026/hollywood-now-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "embargo": ""
+   "embargo": "",
+   "social_image": "img/books-2026/hollywood-now-card.jpg"
   },
   {
    "tag": "Fan watch",
    "byline": "Hollywood News Access",
    "date": "2026-12-10",
-   "image": "img/ariana-peacock-photo-card.jpg",
+   "image": "img/ariana-peacock-photo-web.jpg",
    "photo_author": "Hollywood News Access (branded card, no photo)",
    "photo_licence": "Own branded card",
    "signed_off_by": "Terry Bryant (\"all hands\" site update, Dec 10 2026)",
@@ -119,7 +126,8 @@
    "title": "Ari Fans, Clear Your Weekend: The Eternal Sunshine Tour Comes Home to Peacock Friday and Saturday",
    "dek": "Tears, rehearsals and the first tour in seven years: Ariana Grande lets cameras into the final 30 days before opening night, then hands fans the full show the next night. Are you team doc or team concert?",
    "url": "ariana-grande-eternal-sunshine-peacock-documentary-concert-film.html",
-   "section": "celebrity"
+   "section": "celebrity",
+   "social_image": "img/ariana-peacock-photo-card.jpg"
   },
   {
    "title": "Hollywood Celebrity Publicist Terry Bryant Unveils Seven-Book Series on Fame, AI and Ownership Wealth",
@@ -129,13 +137,14 @@
    "tag": "Press Release",
    "byline": "Press release · PR STARPOWER Publishing",
    "date": "2026-12-04",
-   "image": "img/books-2026/hollywood-now-card.jpg",
+   "image": "img/books-2026/hollywood-now-wide.jpg",
    "photo_author": "PR STARPOWER Publishing",
    "photo_licence": "Own covers and author photo, PR STARPOWER Publishing",
    "no_lede": true,
    "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
    "disclosure": "",
-   "revenue_angle": "Terry Bryant book series: drives $9.99 ebook sales via prstarpower.com."
+   "revenue_angle": "Terry Bryant book series: drives $9.99 ebook sales via prstarpower.com.",
+   "social_image": "img/books-2026/hollywood-now-card.jpg"
   },
   {
    "title": "BREAKING: Sheriff's Investigation Finds No Stabbing at Jamie Foxx's SKVLK Fest",

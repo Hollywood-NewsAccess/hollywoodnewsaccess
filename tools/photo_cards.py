@@ -15,7 +15,9 @@ def font(bold, size):
     return ImageFont.load_default()
 jobs = json.load(open("data/photo-cards.json"))["cards"]
 for j in jobs:
-    if j.get("done"): continue
+    need_card = not j.get("done")
+    need_web = bool(j.get("out_web")) and not j.get("web_done")
+    if not (need_card or need_web): continue
     q = urllib.parse.urlencode({"action": "query", "titles": "File:" + j["commons_file"], "prop": "imageinfo",
          "iiprop": "url|extmetadata", "iiurlwidth": 1600, "format": "json"})
     page = list(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values())[0]
@@ -24,7 +26,15 @@ for j in jobs:
     author = strip(ex.get("Artist", {}).get("value")) or strip(ex.get("Credit", {}).get("value"))
     if not lic or not author or re.search(r"fair use|non-?free|copyright", lic, re.I):
         print("SKIP not clearly free:", j["commons_file"], lic); continue
-    img = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii.get("thumburl") or ii["url"])))).convert("RGB")
+    src = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii.get("thumburl") or ii["url"])))).convert("RGB")
+    if need_web:
+        # Clean photo for the website: no text on it, face kept in frame (16:9).
+        ImageOps.fit(src, (1600, 900), centering=(0.5, j.get("web_focus_y", 0.25))).save(j["out_web"], quality=88)
+        j["web_done"] = True
+        print("WEB ", j["out_web"])
+    if not need_card:
+        continue
+    img = src
     W, H = 1080, 1350
     img = ImageOps.fit(img, (W, H), centering=(0.5, j.get("focus_y", 0.3)))
     # dark fade on the lower half only, so faces stay clean

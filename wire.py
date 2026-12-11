@@ -1328,7 +1328,8 @@ def build_rss(ours, now_la):
     for a in ours[:40]:
         link = "%s/%s" % (site, a.get("link", "").lstrip("/"))
         enclosure = ""
-        img = a.get("image", "")
+        # Social gets the branded card; the site shows the clean photo (Dec 10 2026).
+        img = a.get("social_image") or a.get("image", "")
         if img:
             if not img.startswith("http"):
                 img = "%s/%s" % (site, img.lstrip("/"))
@@ -1632,7 +1633,7 @@ def main():
             "title": a["title"], "link": a["url"], "dek": a.get("dek", ""),
             "summary": a.get("dek", ""), "byline": a.get("byline", ""),
             "tag": a.get("tag", "Hollywood News Access"), "source": "Hollywood News Access", "ticker": a.get("ticker", ""),
-            "image": a.get("image", ""), "image_focus": a.get("image_focus", ""), "date": a.get("date", ""),
+            "image": a.get("image", ""), "social_image": a.get("social_image", ""), "image_focus": a.get("image_focus", ""), "date": a.get("date", ""),
             "photo_subject": a.get("photo_subject", ""),
             "photo_author": a.get("photo_author", ""),
             "photo_licence": a.get("photo_licence", ""),
