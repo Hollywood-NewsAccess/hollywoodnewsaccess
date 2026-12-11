@@ -3,14 +3,15 @@
  "short": "HOLLYWOOD NEWS ACCESS",
  "mono": "HNA",
  "domain": "hollywoodnewsaccess.com",
- "logo": "",
+ "logo": "img/hna-logo-foil.png",
  "tagline": "Celebrity news, red carpets, music, TV and movies, straight from Hollywood.",
  "colors": {
-  "bg": "#0A0908",
+  "bg": "#07070A",
   "ink": "#F4EFE6",
-  "muted": "#A39E94",
-  "line": "#2A2826",
-  "accent": "#D4AF6A"
+  "muted": "#B3ADC2",
+  "line": "#26232F",
+  "accent": "#D9C6FF",
+  "grad": "linear-gradient(115deg,#ffd1f0,#c6b8ff,#a6f0ff,#b8ffd9,#fff4b0,#ffc6a8)"
  },
  "out": "docs/linkinbio.html",
  "buttons": [
