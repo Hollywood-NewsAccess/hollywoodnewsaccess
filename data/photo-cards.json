@@ -17,7 +17,7 @@
    "done": true,
    "credit": "Emma, CC BY-SA 2.0",
    "out_web": "docs/img/ariana-peacock-photo-web.jpg",
-   "web_done": false
+   "web_done": true
   },
   {
    "commons_file": "Zendaya_-_2019_by_Glenn_Francis.jpg",
@@ -35,7 +35,7 @@
    "done": true,
    "credit": "Toglenn, CC BY-SA 4.0",
    "out_web": "docs/img/golden-globes-2027-photo-web.jpg",
-   "web_done": false
+   "web_done": true
   }
  ]
 }
