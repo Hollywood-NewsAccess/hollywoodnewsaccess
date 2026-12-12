@@ -76,6 +76,22 @@
    "web_done": true,
    "done": true,
    "credit": "Alexis Doine, CC0"
+  },
+  {
+   "commons_search": "Rosie O'Donnell",
+   "out": "docs/img/rosie-odonnell-hna-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Celebrity · Homecoming",
+   "headline": "Rosie O’Donnell leaves Ireland: ‘I’m back, and I’m staying’",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/rosie-odonnell-back-in-america-leaves-ireland.html"
+   ],
+   "out_web": "docs/img/rosie-odonnell-hna-photo-web.jpg",
+   "web_focus_y": 0.2
   }
  ]
 }
