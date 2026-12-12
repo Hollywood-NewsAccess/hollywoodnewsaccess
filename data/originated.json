@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Al Leong, the ‘Die Hard’ Henchman Who Swiped a Candy Bar and Won Fans for Life, Dies at 74",
+   "dek": "The martial artist behind Uli in ‘Die Hard’ and Genghis Khan in ‘Bill & Ted’ died Thursday after complications from a stroke. Which Al Leong scene is your all-time favorite?",
+   "url": "al-leong-die-hard-lethal-weapon-dies-at-74.html",
+   "section": "movies",
+   "tag": "Movies",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-12",
+   "image": "img/al-leong-hna-photo-web.jpg",
+   "photo_author": "Photo: Alexis Doine, CC0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/al-leong-hna-photo-card.jpg"
+  },
+  {
    "title": "Pedro Pascal, Florence Pugh and Robert Downey Jr.: The Star-Packed ‘Avengers: Doomsday’ Hits Theaters Friday, Dec. 18",
    "dek": "Robert Downey Jr. is back, this time as Doctor Doom, and he has brought half of Hollywood with him. Here is who is in it, when to go, and why tickets are already flying. Opening night or opening weekend?",
    "url": "avengers-doomsday-cast-pedro-pascal-florence-pugh-december-18.html",
