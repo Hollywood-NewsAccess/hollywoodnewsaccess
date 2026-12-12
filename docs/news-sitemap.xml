@@ -23,4 +23,15 @@
       <news:title>Pedro Pascal, Florence Pugh and Robert Downey Jr.: The Star-Packed ‘Avengers: Doomsday’ Hits Theaters Friday, Dec. 18</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/rosie-odonnell-back-in-america-leaves-ireland.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>Rosie O’Donnell Is Back in America After Nearly Two Years in Ireland: ‘I’m Back, and I’m Staying’</news:title>
+    </news:news>
+  </url>
 </urlset>
