@@ -18,14 +18,30 @@ for j in jobs:
     need_card = not j.get("done")
     need_web = bool(j.get("out_web")) and not j.get("web_done")
     if not (need_card or need_web): continue
-    q = urllib.parse.urlencode({"action": "query", "titles": "File:" + j["commons_file"], "prop": "imageinfo",
-         "iiprop": "url|extmetadata", "iiurlwidth": 1600, "format": "json"})
-    page = list(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values())[0]
-    ii = page["imageinfo"][0]; ex = ii.get("extmetadata", {})
-    lic = strip(ex.get("LicenseShortName", {}).get("value"))
-    author = strip(ex.get("Artist", {}).get("value")) or strip(ex.get("Credit", {}).get("value"))
-    if not lic or not author or re.search(r"fair use|non-?free|copyright", lic, re.I):
-        print("SKIP not clearly free:", j["commons_file"], lic); continue
+    # A job can name a file, or give commons_search: the robot then takes the first
+    # clearly free, large-enough photo that Commons returns for that search.
+    names = [j["commons_file"]] if j.get("commons_file") else []
+    if not names and j.get("commons_search"):
+        sq = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": j["commons_search"] + " filetype:bitmap",
+              "srnamespace": 6, "srlimit": 15, "format": "json"})
+        names = [r["title"][5:] for r in json.loads(get("https://commons.wikimedia.org/w/api.php?" + sq))["query"]["search"]]
+    ii = None
+    for name in names:
+        q = urllib.parse.urlencode({"action": "query", "titles": "File:" + name, "prop": "imageinfo",
+             "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"})
+        page = list(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values())[0]
+        c = (page.get("imageinfo") or [None])[0]
+        if not c: continue
+        ex = c.get("extmetadata", {})
+        lic = strip(ex.get("LicenseShortName", {}).get("value"))
+        author = strip(ex.get("Artist", {}).get("value")) or strip(ex.get("Credit", {}).get("value"))
+        if not lic or not author or re.search(r"fair use|non-?free|copyright", lic, re.I):
+            print("SKIP not clearly free:", name, lic); continue
+        if c.get("width", 0) < 900 or c.get("height", 0) < 600 or not re.search(r"\.(jpe?g|png)$", name, re.I):
+            print("SKIP too small or not a photo:", name); continue
+        ii = c; j["commons_file"] = name; break
+    if not ii:
+        print("NO FREE PHOTO for job:", j.get("out")); continue
     src = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii.get("thumburl") or ii["url"])))).convert("RGB")
     if need_web:
         # Clean photo for the website: no text on it, face kept in frame (16:9).
