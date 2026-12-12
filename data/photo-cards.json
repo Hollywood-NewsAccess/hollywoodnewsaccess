@@ -91,7 +91,11 @@
     "docs/rosie-odonnell-back-in-america-leaves-ireland.html"
    ],
    "out_web": "docs/img/rosie-odonnell-hna-photo-web.jpg",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "commons_file": "Lower Manhattan from Jersey City September 2020 panorama.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "King of Hearts, CC BY-SA 4.0"
   }
  ]
 }
