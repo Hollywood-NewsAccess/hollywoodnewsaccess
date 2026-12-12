@@ -78,7 +78,7 @@
    "credit": "Alexis Doine, CC0"
   },
   {
-   "commons_search": "Rosie O'Donnell 2019",
+   "commons_search": "Lower Manhattan skyline",
    "out": "docs/img/rosie-odonnell-hna-photo-card.jpg",
    "brand": "Hollywood News Access",
    "accent": "#FF2E88",
@@ -86,16 +86,12 @@
    "kicker": "Celebrity · Homecoming",
    "headline": "Rosie O’Donnell leaves Ireland: ‘I’m back, and I’m staying’",
    "domain": "hollywoodnewsaccess.com",
-   "focus_y": 0.2,
+   "focus_y": 0.5,
    "pages": [
     "docs/rosie-odonnell-back-in-america-leaves-ireland.html"
    ],
    "out_web": "docs/img/rosie-odonnell-hna-photo-web.jpg",
-   "web_focus_y": 0.2,
-   "commons_file": "FEMA - 26607 - Photograph by Keith Riggs taken on 10-27-2006 in Louisiana.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Keith Riggs, Public domain"
+   "web_focus_y": 0.5
   }
  ]
 }
