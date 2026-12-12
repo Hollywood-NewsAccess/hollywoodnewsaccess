@@ -56,6 +56,22 @@
    "web_done": true,
    "done": true,
    "credit": "Gage Skidmore, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "Al Leong",
+   "out": "docs/img/al-leong-hna-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Movies · In memoriam",
+   "headline": "‘Die Hard’ and ‘Lethal Weapon’ star Al Leong dies at 74",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/al-leong-die-hard-lethal-weapon-dies-at-74.html"
+   ],
+   "out_web": "docs/img/al-leong-hna-photo-web.jpg",
+   "web_focus_y": 0.2
   }
  ]
 }
