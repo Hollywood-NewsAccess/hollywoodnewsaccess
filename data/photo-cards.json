@@ -91,7 +91,11 @@
     "docs/rosie-odonnell-back-in-america-leaves-ireland.html"
    ],
    "out_web": "docs/img/rosie-odonnell-hna-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "Rosie O'Donnell by David Shankbone.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "David Shankbone, CC BY-SA 3.0"
   }
  ]
 }
