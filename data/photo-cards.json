@@ -71,7 +71,11 @@
     "docs/al-leong-die-hard-lethal-weapon-dies-at-74.html"
    ],
    "out_web": "docs/img/al-leong-hna-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "Airbus A330-200F (Hong Kong AL) (6037800743).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Edwin Leong, CC BY-SA 2.0"
   }
  ]
 }
