@@ -58,7 +58,7 @@
    "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
-   "commons_search": "Al Leong",
+   "commons_search": "Fox Plaza Century City",
    "out": "docs/img/al-leong-hna-photo-card.jpg",
    "brand": "Hollywood News Access",
    "accent": "#FF2E88",
@@ -66,16 +66,12 @@
    "kicker": "Movies · In memoriam",
    "headline": "‘Die Hard’ and ‘Lethal Weapon’ star Al Leong dies at 74",
    "domain": "hollywoodnewsaccess.com",
-   "focus_y": 0.2,
+   "focus_y": 0.4,
    "pages": [
     "docs/al-leong-die-hard-lethal-weapon-dies-at-74.html"
    ],
    "out_web": "docs/img/al-leong-hna-photo-web.jpg",
-   "web_focus_y": 0.2,
-   "commons_file": "Airbus A330-200F (Hong Kong AL) (6037800743).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Edwin Leong, CC BY-SA 2.0"
+   "web_focus_y": 0.4
   }
  ]
 }
