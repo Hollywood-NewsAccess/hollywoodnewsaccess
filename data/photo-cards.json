@@ -91,7 +91,11 @@
     "docs/rosie-odonnell-back-in-america-leaves-ireland.html"
    ],
    "out_web": "docs/img/rosie-odonnell-hna-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "FEMA - 26607 - Photograph by Keith Riggs taken on 10-27-2006 in Louisiana.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Keith Riggs, Public domain"
   }
  ]
 }
