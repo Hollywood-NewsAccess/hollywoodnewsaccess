@@ -45,7 +45,17 @@ for j in jobs:
     src = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii.get("thumburl") or ii["url"])))).convert("RGB")
     if need_web:
         # Clean photo for the website: no text on it, face kept in frame (16:9).
-        ImageOps.fit(src, (1600, 900), centering=(0.5, j.get("web_focus_y", 0.25))).save(j["out_web"], quality=88)
+        # A wide photo is cropped to 16:9. A portrait or tight head shot is never
+        # cropped (that cut faces off at the forehead): the whole photo sits in the
+        # middle of the frame on a soft, darkened, blurred copy of itself.
+        if src.width / src.height >= 1.5:
+            ImageOps.fit(src, (1600, 900), centering=(0.5, j.get("web_focus_y", 0.25))).save(j["out_web"], quality=88)
+        else:
+            from PIL import ImageFilter, ImageEnhance
+            back = ImageEnhance.Brightness(ImageOps.fit(src, (1600, 900)).filter(ImageFilter.GaussianBlur(40))).enhance(0.45)
+            fg = ImageOps.contain(src, (1600, 900))
+            back.paste(fg, ((1600 - fg.width) // 2, (900 - fg.height) // 2))
+            back.save(j["out_web"], quality=88)
         j["web_done"] = True
         print("WEB ", j["out_web"])
     if not need_card:
