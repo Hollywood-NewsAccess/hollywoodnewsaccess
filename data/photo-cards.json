@@ -96,6 +96,22 @@
    "web_done": true,
    "done": true,
    "credit": "King of Hearts, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Frankie Valli",
+   "out": "docs/img/frankie-valli-hna-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Celebrity · Health",
+   "headline": "Frankie Valli, 92, hospitalized; rep says he’s doing better",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.25,
+   "pages": [
+    "docs/frankie-valli-92-hospitalized-cedars-sinai-rep-doing-better.html"
+   ],
+   "out_web": "docs/img/frankie-valli-hna-photo-web.jpg",
+   "web_focus_y": 0.25
   }
  ]
 }
