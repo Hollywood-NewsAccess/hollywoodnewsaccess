@@ -111,7 +111,11 @@
     "docs/frankie-valli-92-hospitalized-cedars-sinai-rep-doing-better.html"
    ],
    "out_web": "docs/img/frankie-valli-hna-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Frankie Valli 2012-10-27.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "SolarScott, CC BY 2.0"
   }
  ]
 }
