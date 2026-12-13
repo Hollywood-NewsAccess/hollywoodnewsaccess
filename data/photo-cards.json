@@ -116,6 +116,22 @@
    "web_done": true,
    "done": true,
    "credit": "SolarScott, CC BY 2.0"
+  },
+  {
+   "commons_search": "Lee Majors",
+   "out": "docs/img/lee-majors-hna-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Celebrity · In Memoriam",
+   "headline": "Lee Majors dies at 87; wife Faith ‘always grateful’",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/lee-majors-dies-at-87-wife-faith-grateful-32-years.html"
+   ],
+   "out_web": "docs/img/lee-majors-hna-photo-web.jpg",
+   "web_focus_y": 0.25
   }
  ]
 }
