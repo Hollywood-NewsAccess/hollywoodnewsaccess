@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Lee Majors Dies at 87, and His Wife Faith Says She’ll ‘Always Be Grateful’ for Their Nearly 32 Years",
+   "dek": "The ‘Six Million Dollar Man’ heartthrob, once half of Hollywood’s golden couple with Farrah Fawcett, died Saturday. What’s your favorite Lee Majors memory?",
+   "url": "lee-majors-dies-at-87-wife-faith-grateful-32-years.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-13",
+   "image": "img/lee-majors-hna-photo-web.jpg",
+   "photo_author": "Photo: Super Festivals from Ft. Lauderdale, USA, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/lee-majors-hna-photo-card.jpg"
+  },
+  {
    "title": "Rosie O’Donnell Is Back in America After Nearly Two Years in Ireland: ‘I’m Back, and I’m Staying’",
    "dek": "The comedian sold her Dublin home and returned to New York, saying she came home for her kids and grandkids. Are you glad Rosie is back?",
    "url": "rosie-odonnell-back-in-america-leaves-ireland.html",
