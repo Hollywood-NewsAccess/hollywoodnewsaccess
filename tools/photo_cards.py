@@ -62,7 +62,7 @@ for j in jobs:
         continue
     img = src
     W, H = 1080, 1350
-    img = ImageOps.fit(img, (W, H), centering=(0.5, j.get("focus_y", 0.3)))
+    img = ImageOps.fit(img, (W, H), centering=(j.get("focus_x", 0.5), j.get("focus_y", 0.3)))
     # dark fade on the lower half only, so faces stay clean
     fade = Image.new("L", (1, H))
     for y in range(H): fade.putpixel((0, y), int(max(0, min(255, (y - H * 0.45) / (H * 0.4) * 235))))
