@@ -170,8 +170,9 @@
    "web_focus_y": 0.25,
    "commons_file": "Journey band.JPG",
    "web_done": true,
-   "done": false,
-   "focus_x": 0.95
+   "done": true,
+   "focus_x": 0.95,
+   "credit": "Matt Becker, CC BY 3.0"
   }
  ]
 }
