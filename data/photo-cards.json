@@ -154,6 +154,20 @@
    "web_done": true,
    "done": true,
    "credit": "Denhud, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "Deen Castronovo",
+   "out": "docs/img/castronovo-hna-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Music · Breaking",
+   "headline": "Journey’s Deen Castronovo dies at 62",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.2,
+   "pages": [],
+   "out_web": "docs/img/castronovo-hna-photo-web.jpg",
+   "web_focus_y": 0.25
   }
  ]
 }
