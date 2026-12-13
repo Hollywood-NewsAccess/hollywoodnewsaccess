@@ -136,6 +136,20 @@
    "web_done": true,
    "done": true,
    "credit": "Super Festivals from Ft. Lauderdale, USA, CC BY 2.0"
+  },
+  {
+   "commons_search": "Dave Keuning",
+   "out": "docs/img/keuning-hna-photo-card.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "kicker": "Celebrity · Breaking",
+   "headline": "Killers star’s wife leaps from window with baby to flee robbers",
+   "domain": "hollywoodnewsaccess.com",
+   "focus_y": 0.2,
+   "pages": [],
+   "out_web": "docs/img/keuning-hna-photo-web.jpg",
+   "web_focus_y": 0.25
   }
  ]
 }
