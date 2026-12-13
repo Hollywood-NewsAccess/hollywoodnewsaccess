@@ -149,7 +149,11 @@
    "focus_y": 0.2,
    "pages": [],
    "out_web": "docs/img/keuning-hna-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Dave Keuning @ Park Live.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Denhud, CC BY-SA 3.0"
   }
  ]
 }
