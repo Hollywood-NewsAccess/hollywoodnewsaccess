@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "The Killers’ Dave Keuning’s Wife Jumped From a Window With Their Baby to Escape Armed Robbers",
+   "dek": "Emilie Keuning says she hurt both feet and ankles, but their 5-month-old daughter was not hurt. It came weeks after she rushed Dave to the hospital with a stroke. Are you sending them strength?",
+   "url": "dave-keuning-wife-emilie-jumps-window-baby-armed-robbers.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-13",
+   "image": "img/keuning-hna-photo-web.jpg",
+   "photo_author": "Photo: Denhud, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/keuning-hna-photo-card.jpg"
+  },
+  {
    "title": "Lee Majors Dies at 87, and His Wife Faith Says She’ll ‘Always Be Grateful’ for Their Nearly 32 Years",
    "dek": "The ‘Six Million Dollar Man’ heartthrob, once half of Hollywood’s golden couple with Farrah Fawcett, died Saturday. What’s your favorite Lee Majors memory?",
    "url": "lee-majors-dies-at-87-wife-faith-grateful-32-years.html",
