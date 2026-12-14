@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "YNW Melly Won’t Face the Death Penalty at His Double-Murder Retrial, Prosecutors Tell His Lawyers",
+   "dek": "Broward prosecutors dropped their bid to seek execution weeks before jury selection opens on Jan. 6. The rapper still faces two first-degree murder charges. Does it change the case?",
+   "url": "ynw-melly-death-penalty-dropped-murder-retrial-broward.html",
+   "section": "music",
+   "tag": "Music",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-14",
+   "image": "img/ynw-melly-hna-photo-web.jpg",
+   "photo_author": "Photo: Georgia Guercio, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/ynw-melly-hna-photo-card.jpg"
+  },
+  {
    "title": "Taye Diggs, Terrell Owens and Rumer Willis Lead the 18 Stars Singing for Their Chairs on ‘The Voice: Celebrity’",
    "dek": "Keke Palmer hosts, Joe Jonas makes his coaching debut, and Jon Lovitz, Joey Lawrence and Bella Poarch are in the mix when NBC’s celebrity edition premieres Feb. 1. Who are you rooting for?",
    "url": "the-voice-celebrity-cast-taye-diggs-terrell-owens-rumer-willis-keke-palmer.html",
