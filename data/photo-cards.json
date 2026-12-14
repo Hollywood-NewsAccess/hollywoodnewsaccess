@@ -238,7 +238,10 @@
    "brand": "Hollywood News Access",
    "accent": "#FF2E88",
    "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com"
+   "domain": "hollywoodnewsaccess.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Georgia Guercio, CC BY-SA 3.0"
   }
  ]
 }
