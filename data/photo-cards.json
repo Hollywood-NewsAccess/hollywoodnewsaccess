@@ -186,7 +186,11 @@
    "brand": "Hollywood News Access",
    "accent": "#FF2E88",
    "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com"
+   "domain": "hollywoodnewsaccess.com",
+   "commons_file": "Rob Reiner 2016.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "LBJLibraryNow, Public domain"
   },
   {
    "commons_search": "Rob Reiner Michele Reiner",
@@ -200,7 +204,11 @@
    "brand": "Hollywood News Access",
    "accent": "#FF2E88",
    "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com"
+   "domain": "hollywoodnewsaccess.com",
+   "commons_file": "Rob Reiner.0845.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Franz Richter (User:FRZ), CC BY-SA 2.5"
   }
  ]
 }
