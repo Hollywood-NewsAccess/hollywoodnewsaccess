@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Rob and Michele Reiner’s Son Jake Says There Was ‘No Argument’ at Conan O’Brien’s Party, One Year After Their Deaths",
+   "dek": "Speaking to NBC News, Jake Reiner shot down the report that his brother Nick fought with their dad the night before the killings: ‘They knew better.’ Are you sending the Reiner family love today?",
+   "url": "jake-reiner-no-argument-conan-party-one-year-later.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-14",
+   "image": "img/reiner-hna-photo-web.jpg",
+   "photo_author": "Photo: LBJLibraryNow, public domain, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/reiner-hna-photo-card.jpg"
+  },
+  {
    "title": "Journey’s Deen Castronovo Dies at 62, and Neal Schon Says His ‘Heart Is Absolutely Shattered’",
    "dek": "The drummer and singer collapsed at a private event in Scottsdale on Saturday night, just days after saying goodbye to the band. KISS’s Paul Stanley called his voice ‘the voice of an angel.’ Are you sending love to his family?",
    "url": "deen-castronovo-dies-neal-schon-heart-shattered.html",
