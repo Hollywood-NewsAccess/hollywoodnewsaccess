@@ -1,88 +1,88 @@
 {
  "trends": [
   {
-   "term": "tutu atwell",
+   "term": "waymo",
+   "traffic": "1000+",
+   "headline": "Waymo is increasingly driving around with no passengers",
+   "url": "https://www.sfgate.com/tech/article/waymo-september-report-22569532.php",
+   "source": "SFGATE",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV30MKpgoPfw0CmD1cprChXyH3XdTDQkTnGnMSipp0mUV4CSsRRUjYb_09NlM"
+  },
+  {
+   "term": "greg rousseau",
    "traffic": "500+",
-   "headline": "NFL star Tutu Atwell Jr.’s nonprofit hosts Christmas toy drive for South Florida children",
-   "url": "https://wsvn.com/sports/nfl-star-tutu-atwell-jr-s-nonprofit-hosts-christmas-toy-drive-for-south-florida-children/",
-   "source": "WSVN",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKyDt4iOexUfT3iisXgGFzfeyNB9B_iDiprj_yfl_sT2GLuayZwuUUOEVy3TY"
+   "headline": "Buffalo Bills inactives at Packers | SNF Week 14",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+   "source": "Buffalo Bills",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCnyv-mdLhk86LG0ZV6eFdyw8wrWtgKIVLPAiuhqSwxjhW0V5VoJQd-hjgDzY"
   },
   {
-   "term": "college volleyball",
-   "traffic": "200+",
-   "headline": "How Wisconsin handles volleyball transfer portal, NCAA tournament overlap",
-   "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/09/wisconsin-badgers-volleyball-kelly-sheffield-approach-transfer-portal-during-ncaa-tournament/93151104007/",
-   "source": "Milwaukee Journal Sentinel",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCOqwMDy5G6aafyI5EQC0DJIp403oN-ZgrerfY6_zhKcTllCQkmEPCbnWAQlg"
-  },
-  {
-   "term": "jaxon smith njigba",
-   "traffic": "1000+",
-   "headline": "WATCH: JSN torches Giants on corner route for Seahawks TD",
-   "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/13/seahawks-vs-giants-wr-jaxon-smith-njigba-scores-td-after-quiet-half/93223100007/",
-   "source": "Seahawks Wire",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWfaiaG5XdO5YDOKv3tVdGpd2jY5H7r4sgwl5w0STp-xcrrZPCI8bz0ZCxZSk"
-  },
-  {
-   "term": "jsn",
-   "traffic": "1000+",
-   "headline": "An odd JSN phenomenon has led to 13 straight Seahawks wins",
-   "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-odd-jaxon-smith-njigba-stat",
-   "source": "Seattle Sports",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuc9uxF98Mkakz5LtozbSVcPSGW_dPQ6P0MvkgXDKOskNsLYaCs69YMUYthBA"
-  },
-  {
-   "term": "nc state vs unc",
-   "traffic": "200+",
-   "headline": "NC State 80-49 UNC Greensboro (Dec 11, 2026) Game Recap",
-   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918963",
-   "source": "ESPN",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJcHDlUo3tSI3loPJuKxT-QTc7SLqNsyvexReA_6Vw-esGTDFezNNxwGkBD3U"
-  },
-  {
-   "term": "ncaa volleyball bracket",
-   "traffic": "5000+",
-   "headline": "NCAA Women’s Volleyball Final Four Predictions: Who Wins It All?",
-   "url": "https://sports.yahoo.com/general/videos/ncaa-women-volleyball-final-four-172013966.html",
+   "term": "kevin zeitler",
+   "traffic": "500+",
+   "headline": "The Three Players Who Could Fix Green Bay's Late Offense",
+   "url": "https://sports.yahoo.com/general/videos/three-players-could-fix-green-002424389.html",
    "source": "Yahoo Sports",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk35YMA8D9XevUvqy-5q9xtO4YCVUJznRNxsAPPxIcUhiHLbFzD_n3NeWb_ek"
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-eppAay61NYhrzkKrjv6WcsqDKpeiumG-85jWyOl6g7mQj9eaExLvdiVeqP4"
   },
   {
-   "term": "santa fe - bucaramanga",
+   "term": "terrel bernard",
+   "traffic": "500+",
+   "headline": "NFL hands down fines to Bills and Patriots players after Week 13 matchup",
+   "url": "https://www.wgrz.com/article/sports/nfl/bills/bills-terrel-bernard-fined-18678-after-patriots-loss/71-701687e2-dcdc-4737-a3cd-526006defab8",
+   "source": "WGRZ",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkOradxJyLCTcpO7XoM2xWsvPEPU33slhOYc5F8q5uwD7tRnan_Inv0119mR8"
+  },
+  {
+   "term": "western illinois leathernecks men's basketball vs iowa hawkeyes men's basketball",
+   "traffic": "200+",
+   "headline": "Three Keys And A Pick: Iowa vs. Western Illinois",
+   "url": "https://247sports.com/college/iowa/longformarticle/iowa-basketball-preview-western-illinois-leathernecks-ben-mccollum-294292213/",
+   "source": "247Sports",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjWRpSjnWf6G88Ii_1jILvsa64LWcsmH8lUi5_bR-y2sTrmt08ov11DXrlTUs"
+  },
+  {
+   "term": "hailee steinfeld",
+   "traffic": "2000+",
+   "headline": "Hailee Steinfeld celebrates 30th birthday with limited-edition Buffalo Bills-inspired apparel",
+   "url": "https://www.wgrz.com/article/life/people/bills-mafia/hailee-steinfeld-teams-up-with-queen-city-vintage-for-buffalo-bills-clothing-collection/71-516075e6-4c47-4967-92f1-e35598913915",
+   "source": "WGRZ",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBRmvoczGVWLRVtpzbD8iPGu7OdbDU1ZsHrXDI00jxoSpa99ISuXuteojy0W8"
+  },
+  {
+   "term": "playstation plus",
    "traffic": "1000+",
-   "headline": "Watch Independiente Santa Fe vs Atlético Bucaramanga",
-   "url": "https://www.fubo.tv/welcome/matches/EP016205795866",
-   "source": "Fubo",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUUEwJikGy1K5_NasAFewQ8yxJ2vaaFwiQ0EHu7PfPskIHPlzlYxD1kX6qU94"
+   "headline": "Steam 9/10 Single-Player Game Officially Made Permanently Free",
+   "url": "https://screenrant.com/steam-free-game-single-player-back-then/",
+   "source": "ScreenRant",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuf25v4OVu_ndK-10V_vH1uN1cR3B6QbR9bdO9vtVP7Z1cgCclUGJkIn2kxeQ"
   },
   {
-   "term": "kayvon thibodeaux",
-   "traffic": "500+",
-   "headline": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
-   "url": "https://www.espn.com/nfl/story/_/id/50736737/giants-kayvon-thibodeaux-rant-boomer-esiason-critique",
-   "source": "ESPN",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQly-wM6xT3PhSImA6MCgFwYPbZuZvKHirV3nyQ2xG0J5F6ewI4L0N3pjM4FnY"
+   "term": "principal outage",
+   "traffic": "1000+",
+   "headline": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+   "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+   "source": "CNBC",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkj1VywTxZGLBNBqEdiOe4S1VQ3oWM_KbgtisdCCFhCoSz8s2TeXAZVK4O7OA"
   },
   {
-   "term": "clippers - spurs",
+   "term": "météo demain",
    "traffic": "500+",
-   "headline": "Game Preview: San Antonio Spurs vs Los Angeles Clippers",
-   "url": "https://www.poundingtherock.com/spurs-game-previews/111894/game-preview-san-antonio-spurs-vs-los-angeles-clippers",
-   "source": "Pounding The Rock",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTd0IPAzrJKkhyWgC929GzBGzikEFBNzLvx_OX-44eJu7jcfnrp2aM_6ncxJs"
+   "headline": "Météo demain en Quebec, lundi 14 décembre 2026",
+   "url": "https://periskopi.com/fr/meteo-demain-canada",
+   "source": "Periskopi",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVN_p4F3U0MGZXjsctsQUYW7bgdEoq1npEes1cBBtZ4KORYCyVt8HoNJiEEgw"
   },
   {
-   "term": "oregon vs oregon state",
+   "term": "snow storm",
    "traffic": "500+",
-   "headline": "Oregon State beats Oregon women’s basketball in overtime: Live updates recap",
-   "url": "https://www.oregonlive.com/collegebasketball/2026/12/live-updates-oregon-vs-oregon-state-womens-basketball.html",
-   "source": "OregonLive.com",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAoi81ILlO6W9AO-wt3giFOpg6Wzsw7CEIH2O-KjnrqkxpZVoZVzeTgCiVOzI"
+   "headline": "First Alert: Winter storm to build into Southcentral through the weekend",
+   "url": "https://www.alaskasnewssource.com/2026/12/11/first-alert-winter-storm-build-into-southcentral-through-weekend/",
+   "source": "Alaska's News Source",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQdMofBLCRkR07oJpD8NFI9ODfgr3Iu0Hht5vl6iFvCU821S1sGisL3kmJtdE"
   }
  ],
- "trends_ent": 2,
- "trends_at": "2026-12-13T23:52+00:00",
+ "trends_ent": 0,
+ "trends_at": "2026-12-14T01:56+00:00",
  "songs": [
   {
    "name": "All I Want for Christmas Is You",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2026-12-13T23:52+00:00",
+ "songs_at": "2026-12-14T01:56+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -172,16 +172,16 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/100x100bb.jpg"
   },
   {
-   "name": "A Morning Walk",
-   "artist": "Larry June & Jake One",
-   "url": "https://music.apple.com/us/album/a-morning-walk/6841749236",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b0/72/bab072a0-30a5-0555-fd63-af493a306db1/199316877694_cover.jpg/100x100bb.jpg"
-  },
-  {
    "name": "you seem pretty sad for a girl so in love",
    "artist": "Olivia Rodrigo",
    "url": "https://music.apple.com/us/album/you-seem-pretty-sad-for-a-girl-so-in-love/1889992111",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg"
+  },
+  {
+   "name": "A Morning Walk",
+   "artist": "Larry June & Jake One",
+   "url": "https://music.apple.com/us/album/a-morning-walk/6841749236",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b0/72/bab072a0-30a5-0555-fd63-af493a306db1/199316877694_cover.jpg/100x100bb.jpg"
   },
   {
    "name": "HABIBTI (FOMO)",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2026-12-13T23:52+00:00"
+ "albums_at": "2026-12-14T01:56+00:00"
 }
