@@ -223,7 +223,8 @@
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Rhododendrites, CC BY-SA 4.0"
   }
  ]
 }
