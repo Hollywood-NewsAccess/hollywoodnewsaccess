@@ -214,7 +214,7 @@
    "out": "docs/img/voice-celebrity-hna-photo-card.jpg",
    "out_web": "docs/img/voice-celebrity-hna-photo-web.jpg",
    "kicker": "TV · The Voice",
-   "headline": "Taye Diggs, T.O. and Rumer Willis join ‘The Voice: Celebrity’",
+   "headline": "Taye Diggs and T.O. join ‘The Voice: Celebrity’",
    "focus_y": 0.3,
    "web_focus_y": 0.5,
    "pages": [],
@@ -223,8 +223,7 @@
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
    "web_done": true,
-   "done": true,
-   "credit": "Rhododendrites, CC BY-SA 4.0"
+   "done": false
   }
  ]
 }
