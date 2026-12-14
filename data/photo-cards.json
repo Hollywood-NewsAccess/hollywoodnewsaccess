@@ -177,8 +177,8 @@
   {
    "commons_search": "Rob Reiner 2016",
    "out": "docs/img/reiner-hna-photo-card.jpg",
-   "kicker": "Celebrity · Exclusive TV",
-   "headline": "Jake Reiner: there was no fight at Conan's party",
+   "kicker": "Celebrity · One Year Later",
+   "headline": "Jake Reiner: there was no fight at Conan’s party",
    "focus_y": 0.2,
    "pages": [],
    "out_web": "docs/img/reiner-hna-photo-web.jpg",
@@ -189,26 +189,7 @@
    "domain": "hollywoodnewsaccess.com",
    "commons_file": "Rob Reiner 2016.jpg",
    "web_done": true,
-   "done": true,
-   "credit": "LBJLibraryNow, Public domain"
-  },
-  {
-   "commons_search": "Rob Reiner Michele Reiner",
-   "out": "tools/probe/p1-card.jpg",
-   "out_web": "tools/probe/p1-web.jpg",
-   "kicker": "probe",
-   "headline": "probe",
-   "focus_y": 0.2,
-   "web_focus_y": 0.25,
-   "pages": [],
-   "brand": "Hollywood News Access",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "commons_file": "Rob Reiner.0845.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Franz Richter (User:FRZ), CC BY-SA 2.5"
+   "done": false
   }
  ]
 }
