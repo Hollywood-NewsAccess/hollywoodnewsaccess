@@ -2,28 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://hollywoodnewsaccess.com/al-leong-die-hard-lethal-weapon-dies-at-74.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Al Leong, the ‘Die Hard’ Henchman Who Swiped a Candy Bar and Won Fans for Life, Dies at 74</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://hollywoodnewsaccess.com/avengers-doomsday-cast-pedro-pascal-florence-pugh-december-18.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Pedro Pascal, Florence Pugh and Robert Downey Jr.: The Star-Packed ‘Avengers: Doomsday’ Hits Theaters Friday, Dec. 18</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/dave-keuning-wife-emilie-jumps-window-baby-armed-robbers.html</loc>
     <news:news>
       <news:publication>
@@ -46,14 +24,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://hollywoodnewsaccess.com/frankie-valli-92-hospitalized-cedars-sinai-rep-doing-better.html</loc>
+    <loc>https://hollywoodnewsaccess.com/jake-reiner-no-argument-conan-party-one-year-later.html</loc>
     <news:news>
       <news:publication>
         <news:name>Hollywood News Access</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Frankie Valli, 92, Rushed to Cedars-Sinai by Ambulance, and His Rep Says He’s Doing Better</news:title>
+      <news:publication_date>2026-12-14T03:51:00Z</news:publication_date>
+      <news:title>Rob and Michele Reiner’s Son Jake Says There Was ‘No Argument’ at Conan O’Brien’s Party, One Year After Their Deaths</news:title>
     </news:news>
   </url>
   <url>
@@ -65,17 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-13</news:publication_date>
       <news:title>Lee Majors Dies at 87, and His Wife Faith Says She’ll ‘Always Be Grateful’ for Their Nearly 32 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://hollywoodnewsaccess.com/rosie-odonnell-back-in-america-leaves-ireland.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Rosie O’Donnell Is Back in America After Nearly Two Years in Ireland: ‘I’m Back, and I’m Staying’</news:title>
     </news:news>
   </url>
 </urlset>
