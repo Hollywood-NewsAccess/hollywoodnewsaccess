@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Azealia Banks’ New York Show Is Off After Her Rant About Slain Subway Chef Jacky Liang",
+   "dek": "She called it a postponement. The City Council Speaker says Sony Hall has canceled it, after more than 30 lawmakers demanded action over her posts about the Brooklyn chef. Did the venue make the right call?",
+   "url": "azealia-banks-sony-hall-show-canceled-jacky-liang.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-14",
+   "image": "img/azealia-hna-photo-web.jpg",
+   "photo_author": "Photo: Found5dollar, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/azealia-hna-photo-card.jpg"
+  },
+  {
    "title": "DJ Matari Wants the World to Slide Into His Groove With ‘Make the Night Move’",
    "dek": "Two glasses by the kitchen light, a slow two-step, and a Los Angeles love song made for couples. DJ Matari’s birthday-week single is out now. Who are you making the night move with?",
    "url": "dj-matari-make-the-night-move-slide-into-my-groove.html",
