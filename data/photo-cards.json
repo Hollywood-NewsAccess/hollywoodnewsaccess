@@ -225,6 +225,20 @@
    "web_done": true,
    "done": true,
    "credit": "Rhododendrites, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "Ft. Lauderdale, FL, Courthouse, Broward County, 11-21-2010 (10).JPG",
+   "out": "docs/img/ynw-melly-hna-photo-card.jpg",
+   "out_web": "docs/img/ynw-melly-hna-photo-web.jpg",
+   "kicker": "Music · Court",
+   "headline": "YNW Melly won’t face the death penalty",
+   "focus_y": 0.4,
+   "web_focus_y": 0.5,
+   "pages": [],
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
