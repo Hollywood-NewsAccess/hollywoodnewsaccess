@@ -191,6 +191,20 @@
    "web_done": true,
    "done": true,
    "credit": "LBJLibraryNow, Public domain"
+  },
+  {
+   "commons_file": "Sony Hall 2 (cropped).jpg",
+   "out": "docs/img/azealia-hna-photo-card.jpg",
+   "out_web": "docs/img/azealia-hna-photo-web.jpg",
+   "kicker": "Celebrity · Backlash",
+   "headline": "Azealia Banks’ NYC show is off after Jacky Liang rant",
+   "focus_y": 0.6,
+   "web_focus_y": 0.5,
+   "pages": [],
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
