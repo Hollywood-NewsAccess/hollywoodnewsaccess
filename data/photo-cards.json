@@ -306,7 +306,10 @@
    "headline": "Kourtney’s Lemme sold for $1 billion",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Britt Bellamy, CC BY 3.0"
   }
  ]
 }
