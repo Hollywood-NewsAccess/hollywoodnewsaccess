@@ -276,6 +276,20 @@
    "web_done": true,
    "done": true,
    "credit": "Sgt. Jordan Arnold, Public domain"
+  },
+  {
+   "commons_file": "Dionne Warwick 2021.jpg",
+   "out": "docs/img/warwick-retires-hna-photo-card.jpg",
+   "out_web": "docs/img/warwick-retires-hna-photo-web.jpg",
+   "kicker": "Music · Legends",
+   "headline": "Dionne Warwick says goodbye to the stage",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": [],
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
