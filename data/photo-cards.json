@@ -259,6 +259,20 @@
    "web_done": true,
    "done": true,
    "credit": "Gage Skidmore, CC BY-SA 3.0"
+  },
+  {
+   "commons_file": "Welcome Riley Green (7) (cropped).jpg",
+   "out": "docs/img/voice-henley-hna-photo-card.jpg",
+   "out_web": "docs/img/voice-henley-hna-photo-web.jpg",
+   "kicker": "TV · The Voice",
+   "headline": "Joe Henley wins ‘The Voice’ for Riley Green",
+   "focus_y": 0.3,
+   "web_focus_y": 0.5,
+   "pages": [],
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
