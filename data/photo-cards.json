@@ -293,6 +293,20 @@
    "web_done": true,
    "done": true,
    "credit": "Montclair Film, CC BY 2.0"
+  },
+  {
+   "commons_file": "Kourtney Kardashian for GQ.png",
+   "out": "docs/img/kourtney-lemme-hna-photo-card.jpg",
+   "out_web": "docs/img/kourtney-lemme-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "kicker": "Celebrity · Money",
+   "headline": "Kourtney’s Lemme sold for $1 billion",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
