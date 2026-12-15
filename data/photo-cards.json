@@ -242,6 +242,20 @@
    "web_done": true,
    "done": true,
    "credit": "Georgia Guercio, CC BY-SA 3.0"
+  },
+  {
+   "commons_file": "Pedro Pascal by Gage Skidmore.jpg",
+   "out": "docs/img/doomsday-carpet-hna-photo-card.jpg",
+   "out_web": "docs/img/doomsday-carpet-hna-photo-web.jpg",
+   "kicker": "Red Carpet · Premiere",
+   "headline": "Avengers assemble at the Doomsday premiere",
+   "focus_y": 0.3,
+   "web_focus_y": 0.5,
+   "pages": [],
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
