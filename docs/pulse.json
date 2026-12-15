@@ -1,6 +1,14 @@
 {
  "trends": [
   {
+   "term": "kodansha",
+   "traffic": "200+",
+   "headline": "Kodansha’s New Nakayoshi Shojo Manga Canceled After Just Two Chapters; Editors Apologize for Damaging Creator’s Trust",
+   "url": "https://www.toy-people.com/en/?p=117714",
+   "source": "玩具人 TOY PEOPLE",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEFtYg9B4VJ8aJ0XqEI3d8FNsRypLU9JxsjEcMU6raTRMwzM77kUsH0jmSIzw"
+  },
+  {
    "term": "forex factory",
    "traffic": "200+",
    "headline": "UK regional labour market statistics: December 2026 ONS release - News and Statistics",
@@ -17,6 +25,22 @@
    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxdBG4M7EVikrV_9R0-OjfpkKzboHKFIZ6Ah4EVg3PNfDh98Y88rWtIeKZkA4"
   },
   {
+   "term": "economic calendar",
+   "traffic": "200+",
+   "headline": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar",
+   "url": "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
+   "source": "Investing.com",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJdfqDb3eiduKl9tLw_UVkNc_rgE4a0MCGi-2h3dNK4fHPREZOMZVDaal7C0"
+  },
+  {
+   "term": "wholesale inflation report",
+   "traffic": "200+",
+   "headline": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
+   "url": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+   "source": "Fox Business",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRdW8-6lhQP2sSEH1ToBdltP60tiEjfdL3u9weuBsHROm2ic_FOhod_ykIe0o"
+  },
+  {
    "term": "bucky irving",
    "traffic": "500+",
    "headline": "Too many carries for Bucky Irving? Not if you ask the Bucs",
@@ -27,10 +51,10 @@
   {
    "term": "arresto",
    "traffic": "200+",
-   "headline": "Donna insegue un uomo in strada nel cuore di Napoli e lo indica alla polizia: arrestato",
-   "url": "https://www.napolitoday.it/cronaca/arresto-rapina-donna-napoli-via-firenze.html",
-   "source": "NapoliToday",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnHY0YWYJS115PTHjDxnGaSU-8wIZFjtJy0KLfiH8K99vDaw4ify6u2Gk4iy4"
+   "headline": "CAMPOSAMPIERO | Stretta contro lo spaccio: arrestato giovanissimo di origine algerina",
+   "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/15/camposampiero-stretta-contro-lo-spaccio-arrestato-giovanissimo-di-origine-algerina",
+   "source": "TgPadova",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRyuljEZ_9em0MTXOcmVbPc47uHcg_gsUABKXqfr7oVb6POColqf6ZpEvevk"
   },
   {
    "term": "doug wilson",
@@ -42,7 +66,7 @@
   },
   {
    "term": "ppi report",
-   "traffic": "500+",
+   "traffic": "1000+",
    "headline": "Stocks futures rise as tech rebounds after Oracle earnings beat: Live updates",
    "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
    "source": "CNBC",
@@ -55,34 +79,10 @@
    "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
    "source": "CNBC",
    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywnpvlJ91BpAuCzLhHzLdjvdM_ZEbCJJGA935-JZqnCMADl66kTU8SUhAeB8"
-  },
-  {
-   "term": "anthony davis celtics trade news",
-   "traffic": "200+",
-   "headline": "Celtics broadcast goes off on Anthony Davis amid trade rumors",
-   "url": "https://sports.yahoo.com/nba/articles/celtics-broadcast-goes-off-anthony-130005678.html",
-   "source": "Yahoo Sports",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUQBOM66Ykh9eoMsIFMwvqhq-4WAXpCHNYY5o6kaXS-8txaQGjAuusJGdiTK0"
-  },
-  {
-   "term": "the rock",
-   "traffic": "200+",
-   "headline": "TNA's Matt And Jeff Hardy Share Favorite WWE Memories Of The Rock",
-   "url": "https://sports.yahoo.com/wrestling/articles/tnas-matt-jeff-hardy-share-193000298.html",
-   "source": "Yahoo Sports",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2SmEyRhSUW_w-364MgYTKMdF_TbnfFJ4bH8F8Gco3ftGk45dmfuu5z900T5Y"
-  },
-  {
-   "term": "kevin o'leary housing market advice",
-   "traffic": "5000+",
-   "headline": "Kevin O'Leary tells Americans earning $140,000 to expect a two-bedroom home, not a 3,500-square-foot one",
-   "url": "https://fortune.com/2026/12/15/kevin-oleary-americans-smaller-homes-mortgage-rates-ai/",
-   "source": "Fortune",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYKproF944lSqy4BbKKu-1V80ad5xC4aPa7oOKBzDW8SDWiIrpkLTPuJ1aGj8"
   }
  ],
- "trends_ent": 2,
- "trends_at": "2026-12-15T13:51+00:00",
+ "trends_ent": 3,
+ "trends_at": "2026-12-15T13:57+00:00",
  "songs": [
   {
    "name": "All I Want for Christmas Is You",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2026-12-15T13:51+00:00",
+ "songs_at": "2026-12-15T13:57+00:00",
  "albums": [
   {
    "name": "NITROUS",
