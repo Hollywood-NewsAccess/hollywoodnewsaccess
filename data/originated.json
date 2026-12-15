@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Freda Payne Is Still Shining: The ‘Band of Gold’ Legend Dazzles Palm Springs at the Follies Tribute",
+   "dek": "In a hand-beaded gown of gold and silver, the Detroit-born icon lit up the historic Plaza Theatre for ‘Still Kicking,’ the one-day celebration of the Fabulous Palm Springs Follies.",
+   "url": "freda-payne-still-kicking-palm-springs-follies-tribute.html",
+   "section": "music",
+   "tag": "Legends",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-14",
+   "image": "img/freda-payne-still-kicking-gown.jpg",
+   "social_image": "img/freda-payne-still-kicking-card.jpg",
+   "photo_author": "Hollywood News Access",
+   "photo_licence": "Own photo",
+   "signed_off_by": "Terry (Freda Payne coverage, Dec 14 2026)",
+   "disclosure": "",
+   "embargo": ""
+  },
+  {
    "title": "YNW Melly Won’t Face the Death Penalty at His Double-Murder Retrial, Prosecutors Tell His Lawyers",
    "dek": "Broward prosecutors dropped their bid to seek execution weeks before jury selection opens on Jan. 6. The rapper still faces two first-degree murder charges. Does it change the case?",
    "url": "ynw-melly-death-penalty-dropped-murder-retrial-broward.html",
