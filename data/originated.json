@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Joe Henley, 19, Wins ‘The Voice’ and Gives Riley Green His First Victory in His First Season as a Coach",
+   "dek": "The Alabama teen, who had never played a professional show, beat Connor Closs with a Tim McGraw song for his late grandfather. Did the right singer win?",
+   "url": "joe-henley-wins-the-voice-season-30-riley-green-first-win.html",
+   "section": "tv",
+   "tag": "TV",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-15",
+   "image": "img/voice-henley-hna-photo-web.jpg",
+   "photo_author": "Photo: Sgt. Jordan Arnold, U.S. Army, public domain, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/voice-henley-hna-photo-card.jpg"
+  },
+  {
    "title": "Freda Payne Is Still Shining: The ‘Band of Gold’ Legend Dazzles Palm Springs at the Follies Tribute",
    "dek": "In a hand-beaded gown of gold and silver, the Detroit-born icon lit up the historic Plaza Theatre for ‘Still Kicking,’ the one-day celebration of the Fabulous Palm Springs Follies.",
    "url": "freda-payne-still-kicking-palm-springs-follies-tribute.html",
