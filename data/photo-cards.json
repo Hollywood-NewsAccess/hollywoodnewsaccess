@@ -359,7 +359,10 @@
    "focus_y": 0.4,
    "focus_x": 0.5,
    "web_focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Michael O'Connor, CC BY-SA 4.0"
   }
  ]
 }
