@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Billy Joel, 77, Sits Back Down at the Piano and Plays ‘Uptown Girl’ for College Students After His Brain Disorder Diagnosis",
+   "dek": "The Piano Man answered questions and played a run of hits at Florida Atlantic University on Monday, a year and a half after a brain condition shut down his tour. Is he coming back for real?",
+   "url": "billy-joel-returns-to-stage-florida-atlantic-university-uptown-girl.html",
+   "section": "music",
+   "tag": "Music",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-16",
+   "image": "img/billy-joel-fau-hna-photo-web.jpg",
+   "photo_author": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/billy-joel-fau-hna-photo-card.jpg"
+  },
+  {
    "title": "Kourtney Kardashian’s Lemme Gummies Are Sold in a Reported $1 Billion Deal, and She Says She Isn’t Going Anywhere",
    "dek": "The vitamin brand she co-founded in 2022 is going to Germany’s The Quality Group. It now makes about 40% of Ulta’s wellness sales. Is Kourtney the real Kardashian business boss?",
    "url": "kourtney-kardashian-lemme-sold-1-billion-quality-group.html",
