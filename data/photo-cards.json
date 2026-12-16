@@ -323,7 +323,10 @@
    "headline": "Billy Joel is back at the piano",
    "focus_y": 0.2,
    "web_focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Raph_PH, CC BY 2.0"
   }
  ]
 }
