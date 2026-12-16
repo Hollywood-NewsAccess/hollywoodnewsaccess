@@ -345,6 +345,21 @@
    "web_done": true,
    "done": true,
    "credit": "nagi usano, CC BY-SA 2.0"
+  },
+  {
+   "commons_file": "Southampton Village Historic District Jobs Lane Antique Store.jpg",
+   "out": "docs/img/henchy-dwi-hna-photo-card.jpg",
+   "out_web": "docs/img/henchy-dwi-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "kicker": "Celebrity · The Hamptons",
+   "headline": "Brooke Shields’ husband charged with DWI",
+   "focus_y": 0.4,
+   "focus_x": 0.5,
+   "web_focus_y": 0.4,
+   "pages": []
   }
  ]
 }
