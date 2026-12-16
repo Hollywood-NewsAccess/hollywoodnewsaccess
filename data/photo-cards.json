@@ -377,7 +377,10 @@
    "focus_y": 0.15,
    "focus_x": 0.55,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Allan Lundell, CC BY 3.0"
   }
  ]
 }
