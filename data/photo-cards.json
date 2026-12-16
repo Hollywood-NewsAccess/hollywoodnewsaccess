@@ -310,6 +310,20 @@
    "web_done": true,
    "done": true,
    "credit": "Britt Bellamy, CC BY 3.0"
+  },
+  {
+   "commons_file": "BillyJoel Hyde Park 2023 (cropped).jpg",
+   "out": "docs/img/billy-joel-fau-hna-photo-card.jpg",
+   "out_web": "docs/img/billy-joel-fau-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "kicker": "Music · Legends",
+   "headline": "Billy Joel is back at the piano",
+   "focus_y": 0.2,
+   "web_focus_y": 0.2,
+   "pages": []
   }
  ]
 }
