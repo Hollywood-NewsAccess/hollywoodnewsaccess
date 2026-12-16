@@ -341,7 +341,10 @@
    "focus_y": 0.25,
    "focus_x": 0.65,
    "web_focus_y": 0.25,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "nagi usano, CC BY-SA 2.0"
   }
  ]
 }
