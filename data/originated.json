@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Robert Downey Jr. Gets Star No. 2,866 on the Walk of Fame as Chris Evans, Chris Hemsworth and the Avengers Cheer Him On",
+   "dek": "Jodie Foster and Jon Favreau toasted him on Hollywood Boulevard three days before he returns to Marvel as Doctor Doom. “Evans, man, I just adore you,” he said. Who should be next?",
+   "url": "robert-downey-jr-hollywood-walk-of-fame-star-avengers-chris-evans-hemsworth.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-16",
+   "image": "img/rdj-star-hna-photo-web.jpg",
+   "photo_author": "Photo: nagi usano, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/rdj-star-hna-photo-card.jpg"
+  },
+  {
    "title": "Billy Joel, 77, Sits Back Down at the Piano and Plays ‘Uptown Girl’ for College Students After His Brain Disorder Diagnosis",
    "dek": "The Piano Man answered questions and played a run of hits at Florida Atlantic University on Monday, a year and a half after a brain condition shut down his tour. Is he coming back for real?",
    "url": "billy-joel-returns-to-stage-florida-atlantic-university-uptown-girl.html",
