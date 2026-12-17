@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Floyd Mayweather Sues 50 Cent, Saying the Rapper ‘Crossed the Line From Trolling’ When He Posted the Boxer’s Passport and IRS Letter on Instagram",
+   "dek": "The suit says the documents came from a former manager Mayweather calls a “federally convicted fraudster.” 50 Cent’s answer: “I didn’t steal your money.” Whose side are you on?",
+   "url": "floyd-mayweather-sues-50-cent-passport-irs-letter-instagram.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-17",
+   "image": "img/mayweather-50cent-hna-photo-web.jpg",
+   "photo_author": "Photo: www.photosbyalyssa.com, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/mayweather-50cent-hna-photo-card.jpg"
+  },
+  {
    "title": "Timothy Busfield Is Charged Again With Child Sex Abuse Two Months After a Judge Threw Out His Case, and His Lawyer Says He’ll Be Cleared",
    "dek": "Albuquerque prosecutors refiled five counts against the ‘West Wing’ star, 69, over claims from two young actors on ‘The Cleaning Lady.’ He denies it all. Should prosecutors get a second try?",
    "url": "timothy-busfield-charged-again-child-sex-abuse-refiled-albuquerque.html",

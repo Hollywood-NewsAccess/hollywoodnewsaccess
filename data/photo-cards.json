@@ -400,7 +400,7 @@
    "credit": "Birgit Fostervold, CC BY-SA 4.0"
   },
   {
-   "commons_search": "50 Cent Final Lap Tour",
+   "commons_search": "50 Cent",
    "out": "docs/img/mayweather-50cent-hna-photo-card.jpg",
    "out_web": "docs/img/mayweather-50cent-hna-photo-web.jpg",
    "brand": "Hollywood News Access",
@@ -411,7 +411,11 @@
    "pages": [],
    "accent": "#FF2E88",
    "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com"
+   "domain": "hollywoodnewsaccess.com",
+   "commons_file": "50 cent en concierto.jpg",
+   "done": true,
+   "web_done": true,
+   "credit": "www.photosbyalyssa.com, CC BY 2.0"
   }
  ]
 }
