@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Dr. Sharonda Cox Plays a Perfect Game and Wins ‘Survivor 51’ 9-0, the First Woman Ever to Do It Without a Single Vote Cast Against Her",
+   "dek": "The 34-year-old OB-GYN resident from Kentucky never had her name written down once in 26 days, swept the jury and took the $1 million. Was this the most dominant win you’ve ever seen?",
+   "url": "survivor-51-winner-sharonda-cox-perfect-game-9-0.html",
+   "section": "tv",
+   "tag": "TV",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-17",
+   "image": "img/survivor-51-sharonda-hna-photo-web.jpg",
+   "photo_author": "Photo: watchwithkristin, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/survivor-51-sharonda-hna-photo-card.jpg"
+  },
+  {
    "title": "Floyd Mayweather Sues 50 Cent, Saying the Rapper ‘Crossed the Line From Trolling’ When He Posted the Boxer’s Passport and IRS Letter on Instagram",
    "dek": "The suit says the documents came from a former manager Mayweather calls a “federally convicted fraudster.” 50 Cent’s answer: “I didn’t steal your money.” Whose side are you on?",
    "url": "floyd-mayweather-sues-50-cent-passport-irs-letter-instagram.html",
