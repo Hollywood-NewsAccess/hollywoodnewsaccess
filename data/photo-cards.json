@@ -398,6 +398,20 @@
    "web_done": true,
    "done": true,
    "credit": "Birgit Fostervold, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "50 Cent",
+   "out": "docs/img/mayweather-50cent-hna-photo-card.jpg",
+   "out_web": "docs/img/mayweather-50cent-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Lawsuit",
+   "headline": "Mayweather sues 50 Cent",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
