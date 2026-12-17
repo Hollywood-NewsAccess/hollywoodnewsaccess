@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Michael Durrell, Donna Martin’s Dad on ‘Beverly Hills, 90210’ and the D.A. on ‘Matlock,’ Dies at 87",
+   "dek": "The Army veteran turned character actor spent nearly five decades on TV, from ‘The Guiding Light’ to ‘Grace and Frankie.’ What role will you always remember him for?",
+   "url": "michael-durrell-dies-87-beverly-hills-90210-matlock.html",
+   "section": "celebrity",
+   "tag": "In Memoriam",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-17",
+   "image": "img/michael-durrell-hna-photo-web.jpg",
+   "photo_author": "Photo: Andrek02, CC0, via Wikimedia Commons",
+   "photo_licence": "Free licence via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/michael-durrell-hna-photo-card.jpg"
+  },
+  {
    "title": "Dr. Sharonda Cox Plays a Perfect Game and Wins ‘Survivor 51’ 9-0, the First Woman Ever to Do It Without a Single Vote Cast Against Her",
    "dek": "The 34-year-old OB-GYN resident from Kentucky never had her name written down once in 26 days, swept the jury and took the $1 million. Was this the most dominant win you’ve ever seen?",
    "url": "survivor-51-winner-sharonda-cox-perfect-game-9-0.html",
