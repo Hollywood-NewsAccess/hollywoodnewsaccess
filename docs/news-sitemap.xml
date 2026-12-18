@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://hollywoodnewsaccess.com/billy-joel-returns-to-stage-florida-atlantic-university-uptown-girl.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:50:00Z</news:publication_date>
-      <news:title>Billy Joel, 77, Sits Back Down at the Piano and Plays ‘Uptown Girl’ for College Students After His Brain Disorder Diagnosis</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/brooke-shields-husband-chris-henchy-dwi-arrest-southampton.html</loc>
     <news:news>
       <news:publication>
@@ -65,17 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T14:00:00Z</news:publication_date>
       <news:title>Robert Downey Jr. Gets Star No. 2,866 on the Walk of Fame as Chris Evans, Chris Hemsworth and the Avengers Cheer Him On</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://hollywoodnewsaccess.com/steve-jones-sex-pistols-hospitalized-portsmouth-bristol-shows-canceled.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:50:00Z</news:publication_date>
-      <news:title>Sex Pistols Legend Steve Jones, 71, Is Rushed to Hospital 45 Minutes Before Showtime, and Two Farewell-Tour Shows Are Scrapped</news:title>
     </news:news>
   </url>
   <url>
