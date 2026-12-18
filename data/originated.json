@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Geneviève Bujold, the Oscar-Nominated Star of ‘Anne of the Thousand Days’ and ‘Coma,’ Dies at 84",
+   "dek": "She played Anne Boleyn opposite Richard Burton, ran from a sinister hospital in ‘Coma’ and was briefly Star Trek’s first Captain Janeway. Which Bujold role do you remember most?",
+   "url": "genevieve-bujold-dies-84-anne-of-the-thousand-days-coma.html",
+   "section": "movies",
+   "tag": "In Memoriam",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-18",
+   "image": "img/bujold-dies-84-hna-photo-web.jpg",
+   "photo_author": "Photo: still from ‘Coma’ as printed in the New York Amsterdam News, 1977, public domain, via Wikimedia Commons",
+   "photo_licence": "Public domain via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/bujold-dies-84-hna-photo-card.jpg"
+  },
+  {
    "title": "Willie Geist Signs Off ‘Morning Joe’ After Nearly 20 Years: ‘20 Years Is Not a Job; It’s a Life’",
    "dek": "He has sat at that table more than 4,000 times. Now he moves full time to NBC’s ‘Today’ and ‘Sunday Today.’ Will you miss him on weekday mornings?",
    "url": "willie-geist-signs-off-morning-joe-nearly-20-years.html",
