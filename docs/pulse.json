@@ -1,6 +1,14 @@
 {
  "trends": [
   {
+   "term": "ben affleck",
+   "traffic": "200+",
+   "headline": "Matt Damon Says He's a Better Actor Than Ben Affleck Per Netflix Data",
+   "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
+   "source": "Variety",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNfOHVgQPoL-4cJ3g1IJMWM2T1K6-M0TTR0fJj4ogxNhwc5L5JWkneZOhj6sE"
+  },
+  {
    "term": "original x-men avengers doomsday farewell",
    "traffic": "500+",
    "headline": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
@@ -9,80 +17,72 @@
    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM"
   },
   {
-   "term": "evening news ratings december 7",
+   "term": "hbo max",
+   "traffic": "1000+",
+   "headline": "Unwatchable R-Rated Batman Movie Makes The Dark Knight Rises Look Like a Masterpiece",
+   "url": "https://www.polygon.com/batman-knightquest-review/",
+   "source": "Polygon.com",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc1Iq9_tkeMnWxSHC3XmvynB64Y_EKbhGlwBostEV7c9IViT4XBnUv7Jf3cdc"
+  },
+  {
+   "term": "real sociedad",
+   "traffic": "500+",
+   "headline": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
+   "url": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
+   "source": "The New York Times",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThgf5GEKvuk0FbRgtpyA26VKNV8QijRVy4lOTmLURIZZDK-toqaTWjqLO8uwc"
+  },
+  {
+   "term": "charlie sheen",
    "traffic": "200+",
+   "headline": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
+   "url": "https://www.foxnews.com/entertainment/charlie-sheen-eyes-escape-california-rampant-crime-soaring-taxes",
+   "source": "Fox News",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQdwQW-t5kttDwAvA5jbNrBJBLfeqBtUXbfYrHwsA8ICHMthVZeAvcw3Y9FEY"
+  },
+  {
+   "term": "héctor fort",
+   "traffic": "200+",
+   "headline": "Héctor Fort da un paso al frente en la Real Sociedad",
+   "url": "https://www.sport.es/es/noticias/barca/hector-fort-da-paso-frente-137149171",
+   "source": "SPORT",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfRTQm0wEVjGElHWixaldV7_-FQj5sNEXcK41ELFGea0CZOqCHzN-zn-Vw4So"
+  },
+  {
+   "term": "mammoth vs oilers",
+   "traffic": "1000+",
+   "headline": "Mammoth at Oilers projected lineups",
+   "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
+   "source": "NHL.com",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+  },
+  {
+   "term": "rb leipzig vs borussia dortmund standings",
+   "traffic": "500+",
+   "headline": "BVB defender goes from hero to zero in title race decider 🟥",
+   "url": "https://sports.yahoo.com/soccer/articles/bvb-defender-goes-hero-zero-182000045.html",
+   "source": "Yahoo Sports",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlog9HR-tnDq8YIOKrDTFW-F39McSINLGLQmtV5iOmCcIOPrEo5IKm1rMEdNU"
+  },
+  {
+   "term": "roblox 2026 wrapped",
+   "traffic": "2000+",
+   "headline": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
+   "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
+   "source": "Roblox",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc5YiviyQpPpgCMNSR1_QEjrmw1jpYji5nkPpdh75Ndo_ZV09meF7cFL6FVe0"
+  },
+  {
+   "term": "evening news ratings december 7",
+   "traffic": "500+",
    "headline": "THE #1 NEWSCAST IS ‘ABC WORLD NEWS TONIGHT WITH DAVID MUIR,’ WINNING ACROSS THE BOARD IN TOTAL VIEWERS, ADULTS 25-54 AND ADULTS 18-49 — LEADING NBC BY 1.5 MILLION VIEWERS AND CBS BY 4.2 MILLION",
    "url": "https://www.detpress.com/abcnews/pressrelease/the-1-newscast-on-broadcast-and-cable-is-abc-world-news-tonight-with-david-muir-winning-total-viewers-adults-25-54-and-adults-18-49-and-leading-nbc-by-1-5-million-viewers/",
    "source": "detpress.com",
    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW5Rqho60rIwNLEiSqLiyebXKrMFp88bZ0FrET_0MX6BIWSKXNiCfv9p3Acr4"
-  },
-  {
-   "term": "unc basketball schedule",
-   "traffic": "200+",
-   "headline": "The Tar Heels' Numbers, Rankings & Metrics",
-   "url": "https://247sports.com/college/miami/article/north-carolina-tar-heels-basketball-coach-michael-malone-294480823/",
-   "source": "247Sports",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtSFGmkIBPSJB6p_xmJ0fwSxdewu4uAKEXvuam2hI1RGfzROz6bIi3zX3xy_M"
-  },
-  {
-   "term": "serie a",
-   "traffic": "2000+",
-   "headline": "Milan-Como, pari spettacolo: Paz risponde a Pulisic. Amorim e Fabregas perdono terreno dalle prime",
-   "url": "https://www.gazzetta.it/Calcio/Serie-A/Milan/19-12-2026/milan-como-live-risultato-e-gol-in-diretta-serie-a.shtml",
-   "source": "La Gazzetta dello Sport",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ670Wn6QcBaOj4h1G6Ul12AUh-KnoKE9JxH1C3xwqXC-1J5AgEsxm9qDt8uqk"
-  },
-  {
-   "term": "todd bates",
-   "traffic": "500+",
-   "headline": "Brent Venables discusses opportunities for OU assistants, including coveted DT coach Todd Bates",
-   "url": "https://247sports.com/college/oklahoma/article/brent-venables-discusses-todd-bates-importance-to-oklahoma-potential-job-opportunities-294525817/",
-   "source": "247Sports",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjn00_kBJSNchP64vfRECmjoLilhcZTbqJjFW7uBl25hkHXo8y00uLY6vWVpg"
-  },
-  {
-   "term": "freddie roach alabama",
-   "traffic": "500+",
-   "headline": "Alabama not renewing contract of defensive line coach Freddie Roach, per report",
-   "url": "https://247sports.com/college/alabama/article/alabama-not-renewing-contract-of-defensive-line-coach-freddie-roach-per-report-294603351/",
-   "source": "247Sports",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZqjJmOHhha2vZudDp7PMYua75UKkeqd3NfVhCeTABCjLYPM_leAu4EyLtsR4"
-  },
-  {
-   "term": "cooper ranvier",
-   "traffic": "200+",
-   "headline": "Iowa's Anthony Hawkins leaps over the line to block Tennessee's FG",
-   "url": "https://www.espn.com/video/clip/_/id/50828331/iowa-anthony-hawkins-leaps-line-block-tennessee-fg",
-   "source": "ESPN",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCaLqduOA9dN9V04gAVfu-LFfV6zctVp-l4jTCSCglSKsITn4KDSaRfJ8Ue80"
-  },
-  {
-   "term": "unc vs kentucky",
-   "traffic": "1000+",
-   "headline": "Big Blue Preview: Kentucky vs. North Carolina",
-   "url": "https://ukathletics.com/news/2026/12/18/big-blue-preview-kentucky-vs-north-carolina-3/",
-   "source": "UKAthletics",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvwrJt3SSvYiKDGlI7qViREjOomEZ_a64a8SbFA9_hAcgPytu2F9t2GZKybY"
-  },
-  {
-   "term": "cam buffington",
-   "traffic": "500+",
-   "headline": "Iowa Linebacker Cam Buffington On What It Means To Be A Hawkeye As A Small Town Iowan",
-   "url": "https://247sports.com/video/iowa-linebacker-cam-buffington-on-what-it-means-to-be-a-hawkeye-as-a-small-town-iowan-14914138/",
-   "source": "247Sports",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv4zfRYDhP9Q7-pmlHpcEvGWcL4Ik2JBel_soFMgR3O8z6kwcbHiLq-DicTmQ"
-  },
-  {
-   "term": "katie miller",
-   "traffic": "200+",
-   "headline": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-   "source": "The New York Times",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShj8b7fTyCmogODBlNWOEY4k0WTgyAfRe7kfexucUB6Y_5AtYzmLKEM1Cnxm4"
   }
  ],
- "trends_ent": 1,
- "trends_at": "2026-12-19T19:49+00:00",
+ "trends_ent": 3,
+ "trends_at": "2026-12-19T20:16+00:00",
  "songs": [
   {
    "name": "All I Want for Christmas Is You",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2026-12-19T19:49+00:00",
+ "songs_at": "2026-12-19T20:16+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2026-12-19T19:49+00:00"
+ "albums_at": "2026-12-19T20:16+00:00"
 }
