@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Dan Aykroyd, 74, Reveals a Staph Infection Ate His Ankle Cartilage and Forced a Fusion: ‘Injury Non-Vodka Related’",
+   "dek": "The ‘Ghostbusters’ legend posted his cast and an X-ray full of screws next to his own vodka bottles. His debut novel is now due May 18. Will you be first in line for ‘Soulhider’?",
+   "url": "dan-aykroyd-staph-infection-ankle-fusion-non-vodka-related.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-19",
+   "image": "img/aykroyd-ankle-hna-photo-web.jpg",
+   "photo_author": "Photo: Rnunezart, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/aykroyd-ankle-hna-photo-card.jpg"
+  },
+  {
    "title": "Chi McBride’s Cause of Death Revealed: ‘Hawaii Five-0’ and ‘Boston Public’ Star Died of Heart Disease at 66",
    "dek": "His death certificate lists hardened arteries, with kidney disease as a contributing condition, and puts his age at 66, not 65. What’s your favorite Chi McBride role?",
    "url": "chi-mcbride-cause-of-death-revealed-heart-disease-death-certificate.html",
