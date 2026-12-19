@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "A’ja Wilson and Bam Adebayo Are Engaged and Expecting Their First Baby: ‘We’re Built for This’",
+   "dek": "The five-time WNBA MVP told Vogue she is pregnant with the Miami Heat star’s child, due early next year. Will she chase a sixth MVP after the baby comes?",
+   "url": "aja-wilson-bam-adebayo-expecting-first-child-engaged.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-19",
+   "image": "img/aja-wilson-baby-hna-photo-web.jpg",
+   "photo_author": "Photo: John Mac, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 2.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/aja-wilson-baby-hna-photo-card.jpg"
+  },
+  {
    "title": "Dan Aykroyd, 74, Reveals a Staph Infection Ate His Ankle Cartilage and Forced a Fusion: ‘Injury Non-Vodka Related’",
    "dek": "The ‘Ghostbusters’ legend posted his cast and an X-ray full of screws next to his own vodka bottles. His debut novel is now due May 18. Will you be first in line for ‘Soulhider’?",
    "url": "dan-aykroyd-staph-infection-ankle-fusion-non-vodka-related.html",
