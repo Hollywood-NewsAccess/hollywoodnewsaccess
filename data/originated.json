@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Chi McBride’s Cause of Death Revealed: ‘Hawaii Five-0’ and ‘Boston Public’ Star Died of Heart Disease at 66",
+   "dek": "His death certificate lists hardened arteries, with kidney disease as a contributing condition, and puts his age at 66, not 65. What’s your favorite Chi McBride role?",
+   "url": "chi-mcbride-cause-of-death-revealed-heart-disease-death-certificate.html",
+   "section": "tv",
+   "tag": "In Memoriam",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-19",
+   "image": "img/chi-mcbride-cause-of-death-hna-photo-web.jpg",
+   "photo_author": "Photo: Cameron Yee, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/chi-mcbride-cause-of-death-hna-photo-card.jpg"
+  },
+  {
    "title": "Geneviève Bujold, the Oscar-Nominated Star of ‘Anne of the Thousand Days’ and ‘Coma,’ Dies at 84",
    "dek": "She played Anne Boleyn opposite Richard Burton, ran from a sinister hospital in ‘Coma’ and was briefly Star Trek’s first Captain Janeway. Which Bujold role do you remember most?",
    "url": "genevieve-bujold-dies-84-anne-of-the-thousand-days-coma.html",
