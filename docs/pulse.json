@@ -1,6 +1,30 @@
 {
  "trends": [
   {
+   "term": "courtland sutton",
+   "traffic": "500+",
+   "headline": "Broncos WR Courtland Sutton has been listed as a potential surprise cut/trade candidate this offseason",
+   "url": "https://www.milehighreport.com/denver-broncos-news/196164/broncos-courtland-sutton-cut-trade-rumor-news",
+   "source": "Mile High Report",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkd9ovp4l7-pX9c5y6PVJAyR906Mb-quM6jfQLDsdRlD2Sbpo-RmyZ6V0G-pI"
+  },
+  {
+   "term": "breece hall",
+   "traffic": "1000+",
+   "headline": "Fernando Mendoza or Breece Hall",
+   "url": "https://www.fantasysp.com/start/nfl/882856/fernando-mendoza-or-breece-hall",
+   "source": "FantasySP",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiC7Ozi-HoPUicfjH5FoaUnIa84OJl7wFUuis9Nh7RVJ58R0zLXIUiLGL18jM"
+  },
+  {
+   "term": "iran war",
+   "traffic": "500+",
+   "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’",
+   "url": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
+   "source": "The Hill",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN9oxNNZyfBzR7z4OpC1GNwLeQGM03r5nIz7M9Tl26es7NBD5lWBhUJj2-98I"
+  },
+  {
    "term": "waymo",
    "traffic": "1000+",
    "headline": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
@@ -9,20 +33,28 @@
    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbnMC_r8rKVeTMvLbIaLEfZ6HnxrDowqR2bQM8-CZ5g3_MsACK9sRssziR7NA"
   },
   {
-   "term": "iran war",
-   "traffic": "2000+",
-   "headline": "Iran war live: ‘Specialist assassinated’ in Iran; 1 killed at Beirut rally",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
-   "source": "Al Jazeera",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRdw3Oxe0CK20wzSr3utPhdZfALH26nW92p0JTWkEvZT99uLWoiNWX3atNVBE"
-  },
-  {
    "term": "municipal - xelajú mc",
-   "traffic": "200+",
+   "traffic": "500+",
    "headline": "Mario Acevedo advierte a Xelajú MC: \"No conocemos la derrota en El Trébol\"",
    "url": "https://espndeportes.espn.com/futbol/guatemala/nota/_/id/17660344/mario-acevedo-municipal-xelaju-final-apertura-2026",
    "source": "ESPN Deportes",
    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFFYu6cu4lhPN51QBzPpss4ApuPgyr5kgy1wwEwR5zrFskhRbHK4Uh0r_ksjg"
+  },
+  {
+   "term": "mendoza raiders",
+   "traffic": "200+",
+   "headline": "Mendoza's 2-yard TD pass to Tre Tucker trims Broncos' lead to 10-9 in first half",
+   "url": "https://www.nfl.com/videos/mendoza-s-2-yard-td-pass-to-tre-tucker-trims-broncos-lead-to-10-9-in-first-half",
+   "source": "NFL.com",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDx6fdXqpqr3a1Qh4CrDxQkWHPMkAwGYO_WFEkVjxMFAasb-LV6Ps7y5hdYzc"
+  },
+  {
+   "term": "harrison wallace",
+   "traffic": "1000+",
+   "headline": "Hurst has 29 yards on 6 targets",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/hurst-has-29-yards-on-6-targets",
+   "source": "NBC Sports",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJNbatu9yMlIys8Hncqzwh7mxLjLWBghzevtH9QgzVU2UUo6E2wR59IRQkOos"
   },
   {
    "term": "lilly",
@@ -33,56 +65,24 @@
    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR62DjPSNpJfFLEWgA70FYwA598EnUlVexLzj4_954TEHzO9ELcXzbD-4-ocso"
   },
   {
+   "term": "mers",
+   "traffic": "500+",
+   "headline": "China confirms first MERS cases since 2015, with one death",
+   "url": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
+   "source": "CNN",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35iRlyEmYQq60D9MFywl7OHQsdFWXLkbP6REtfy21Kyq8F1gu1QLcLyXnXtc"
+  },
+  {
    "term": "thunder vs hawks",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "headline": "Thunder vs. Hawks: Live updates, highlights for Sunday's game",
    "url": "https://sports.yahoo.com/nba/articles/thunder-vs-hawks-live-updates-230021288.html",
    "source": "Yahoo Sports",
    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMh-JOcLqN5Nyt72arQSWu670HSaCddmr_ARM9RLF7NP4AVpo_EJffrYx4AnI"
-  },
-  {
-   "term": "cade klubnik",
-   "traffic": "2000+",
-   "headline": "Cade Klubnik has ‘grown so much’ in Jets QB room with Geno Smith as mentor",
-   "url": "https://nypost.com/2026/12/19/sports/cade-klubnik-has-grown-so-much-as-jets-qb-with-geno-smith-as-mentor/",
-   "source": "New York Post",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL6RsUNIVIGEq8m4WcOz0BegeZrNCA8RtgWa2fX4_Ps4EnCdkCJmSHuYRrFXM"
-  },
-  {
-   "term": "rangers vs islanders",
-   "traffic": "1000+",
-   "headline": "NHL On Tap: Zibanejad chasing Rangers milestone at Islanders",
-   "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-20-2026",
-   "source": "NHL.com",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCh29qAlCqL3CLUhBz9O6dKZ_Iab6aKqoU68F2X6ixpVP1SD0UDSp3vX7N1h8"
-  },
-  {
-   "term": "predators vs devils",
-   "traffic": "1000+",
-   "headline": "Game Preview: Devils vs Predators • Dec 20, 2026 | New Jersey Devils",
-   "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-nsh/12-20-2026/2026020581/preview",
-   "source": "NHL.com",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqyY70thdSaKWiMmfz34dCuqtgFYkC_tws6zClIIhABgs2b-4A8ImktEBHaGE"
-  },
-  {
-   "term": "ducks vs oilers",
-   "traffic": "500+",
-   "headline": "Ducks at Oilers projected lineups",
-   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
-   "source": "NHL.com",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-  },
-  {
-   "term": "kim novak",
-   "traffic": "200+",
-   "headline": "Kim Novak, 93, Is Hopeful Her and Sammy Davis Jr.’s Love Story Will Be Told Tastefully One Day: ‘We Both Had Something to Prove’ (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kim-novak-93-hopeful-her-192138402.html",
-   "source": "Yahoo",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgv_uX_vXpqtv2reHYV_VfSELvemLaFSjZ7zHJbZYpL6hVrqQ7iikLaPZ-Kew"
   }
  ],
- "trends_ent": 0,
- "trends_at": "2026-12-20T23:34+00:00",
+ "trends_ent": 1,
+ "trends_at": "2026-12-20T23:49+00:00",
  "songs": [
   {
    "name": "All I Want for Christmas Is You",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2026-12-20T23:34+00:00",
+ "songs_at": "2026-12-20T23:49+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2026-12-20T23:34+00:00"
+ "albums_at": "2026-12-20T23:49+00:00"
 }
