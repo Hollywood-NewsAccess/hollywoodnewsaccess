@@ -78,4 +78,15 @@
       <news:title>Olympian Tabby Stoecker Wins ‘Strictly Come Dancing’ After a Three-Way Tie, Beating Pop Star Delta Goodrem in the Final</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/timothee-chalamet-snl-ai-guardrails-f-bomb-goodnights.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T23:50:00Z</news:publication_date>
+      <news:title>Timothée Chalamet Drops an F-Bomb in an Unscripted ‘SNL’ Plea on AI: ‘We Don’t All Want to F—ing Die’</news:title>
+    </news:news>
+  </url>
 </urlset>
