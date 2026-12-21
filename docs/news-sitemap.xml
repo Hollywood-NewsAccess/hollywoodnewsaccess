@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://hollywoodnewsaccess.com/aja-wilson-bam-adebayo-expecting-first-child-engaged.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T19:49:00Z</news:publication_date>
-      <news:title>A’ja Wilson and Bam Adebayo Are Engaged and Expecting Their First Baby: ‘We’re Built for This’</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/avengers-doomsday-365-million-biggest-opening-ever-dune-part-three-dunesday.html</loc>
     <news:news>
       <news:publication>
@@ -43,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T13:48:00Z</news:publication_date>
       <news:title>Frankie Valli, the Falsetto Voice of the Four Seasons, Dies at 92: ‘A Voice Unlike Any Other’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/lance-henriksen-dies-86-aliens-bishop-terminator-millennium.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:51:00Z</news:publication_date>
+      <news:title>Lance Henriksen, the Android Bishop in ‘Aliens’ and the Star of ‘Millennium,’ Dies at 86: ‘Larger Than Life’</news:title>
     </news:news>
   </url>
   <url>
