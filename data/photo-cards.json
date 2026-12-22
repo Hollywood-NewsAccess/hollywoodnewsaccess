@@ -416,6 +416,22 @@
    "done": true,
    "web_done": true,
    "credit": "www.photosbyalyssa.com, CC BY 2.0"
+  },
+  {
+   "commons_file": "BritneyPieceofMe8.jpg",
+   "out": "docs/img/britney-defends-timberlake-hna-photo-card.jpg",
+   "out_web": "docs/img/britney-defends-timberlake-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Music",
+   "headline": "Britney defends Justin Timberlake, regrets memoir",
+   "focus_y": 0.2,
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "https://www.flickr.com/people/113555232@N04/, CC BY 2.0"
   }
  ]
 }
