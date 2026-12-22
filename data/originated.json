@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "50 Cent Is Pardoned for the Drug Convictions He Got at 19, and the Governor He Once Blasted Tells Him, ‘Merry Christmas, Curtis!’",
+   "dek": "New York’s Kathy Hochul wiped the slate for 50 Cent and for Shyne, the rapper who went to prison over the Club New York shooting. Who deserves the next one?",
+   "url": "50-cent-shyne-pardoned-governor-hochul-drug-convictions-new-york.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-22",
+   "image": "img/50cent-pardon-hna-photo-web.jpg",
+   "photo_author": "Photo: www.photosbyalyssa.com, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/50cent-pardon-hna-photo-card.jpg"
+  },
+  {
    "title": "‘Avengers: Doomsday’ Hits $1 Billion in Six Days, and Marvel Caves to Fans: The Post-Credits Scene Is Coming to Every Theater",
    "dek": "The Monday record fell too. But fans who paid opening weekend and missed the final scene are not over it. Would you buy a second ticket?",
    "url": "avengers-doomsday-1-billion-six-days-post-credits-scene-all-theaters.html",
