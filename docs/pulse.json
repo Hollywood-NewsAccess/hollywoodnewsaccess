@@ -1,6 +1,14 @@
 {
  "trends": [
   {
+   "term": "portland trail blazers vs brooklyn nets",
+   "traffic": "2000+",
+   "headline": "Ja Morant Injured, Latest Updates on Blazers Star After Exiting vs. Nets",
+   "url": "https://bleacherreport.com/articles/25548125-ja-morant-injured-latest-updates-blazers-star-after-exiting-vs-nets",
+   "source": "Bleacher Report",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGVD2NzOrxxBkF9SbQf5hTbym6HwkyhlkzhVsXNIpXuk_WpyC74Rod_oaMooI"
+  },
+  {
    "term": "robert spillane",
    "traffic": "500+",
    "headline": "Troy Aikman rips officiating on live TV during Patriots-Chiefs game",
@@ -23,14 +31,6 @@
    "url": "https://www.espn.com/video/clip/_/id/50854233/game-highlights",
    "source": "ESPN",
    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrl8Qrlhf8uMxUgho1Hjdmahrdy7vKzl64kl2HHtmz0HyZ8P-F1VVdPnWC8RA"
-  },
-  {
-   "term": "portland trail blazers vs brooklyn nets",
-   "traffic": "2000+",
-   "headline": "Morant, Williams Exit Early Versus Nets With Injuries",
-   "url": "https://www.blazersedge.com/trail-blazers-news/120097/portland-trail-blazers-ja-morant-robert-williams-nba-injury-news-brooklyn-nets-update",
-   "source": "Blazer's Edge",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlGw5MMtpbgMt1uWIrmJqb7i8KVduEXClYFWpwYjZzDNRCgMWf6F1Ve2izXTE"
   },
   {
    "term": "dianna russini",
@@ -81,8 +81,8 @@
    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3yv5cQWjFDoXpE_4xZrYgA2AJ1aJbSW-rw9J9abAiqKOdEzO3vRVkVGtOV8g"
   }
  ],
- "trends_ent": 2,
- "trends_at": "2026-12-22T03:53+00:00",
+ "trends_ent": 3,
+ "trends_at": "2026-12-22T03:56+00:00",
  "songs": [
   {
    "name": "All I Want for Christmas Is You",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2026-12-22T03:53+00:00",
+ "songs_at": "2026-12-22T03:56+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2026-12-22T03:53+00:00"
+ "albums_at": "2026-12-22T03:56+00:00"
 }
