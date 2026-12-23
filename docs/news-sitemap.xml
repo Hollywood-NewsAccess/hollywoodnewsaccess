@@ -57,17 +57,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://hollywoodnewsaccess.com/juan-dixon-files-divorce-robyn-dixon-rhop-second-time.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T23:49:00Z</news:publication_date>
-      <news:title>Juan Dixon Files to Divorce ‘RHOP’ Star Robyn Dixon Again, a Week After She Called Their Bond ‘a Beautiful Thing’</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/kanye-west-bianca-censori-first-wedding-not-vow-renewal-beverly-hills.html</loc>
     <news:news>
       <news:publication>
@@ -87,6 +76,17 @@
       </news:publication>
       <news:publication_date>2026-12-22T14:13:00Z</news:publication_date>
       <news:title>‘The Legend of Zelda’ Movie Trailer Is Here: First Look at Link, Zelda and Ganondorf, With Sam Neill as the King</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/taylor-swift-arrowhead-stadium-crew-800-cash-christmas-gifts-chiefs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:59:00Z</news:publication_date>
+      <news:title>Taylor Swift Walks Into the Arrowhead Announcers’ Booth With About $800 in Cash and Plays Santa for the Crew</news:title>
     </news:news>
   </url>
 </urlset>
