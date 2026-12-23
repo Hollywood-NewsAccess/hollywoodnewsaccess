@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Kanye West Says That Giant White Dome Was for His Actual Wedding to Bianca Censori: ‘It Was Not a Vow Renewal’",
+   "dek": "They have been married for four years, but he says they never had a wedding until this weekend. Would you throw one four years later?",
+   "url": "kanye-west-bianca-censori-first-wedding-not-vow-renewal-beverly-hills.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-23",
+   "image": "img/kanye-wedding-hna-photo-web.jpg",
+   "photo_author": "Photo: Cosmopolitan UK, CC BY 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 3.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/kanye-wedding-hna-photo-card.jpg"
+  },
+  {
    "title": "Jessica Biel Finally Talks About Those Justin Timberlake Photos: ‘The Issue for Me Was the Drinking’",
    "dek": "Seven years after the hand-holding pictures, she says the cheating rumor was never what hurt. It was the alcohol. Would you have stayed?",
    "url": "jessica-biel-justin-timberlake-drinking-broke-my-heart-alisha-wainwright-docuseries.html",
