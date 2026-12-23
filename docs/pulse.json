@@ -1,12 +1,60 @@
 {
  "trends": [
   {
-   "term": "arianna roberson",
+   "term": "news leak",
+   "traffic": "200+",
+   "headline": "Evacuations, shelter-in-place near First Hill Hospital after subcontractor strikes gas line",
+   "url": "https://www.kiro7.com/news/local/seattle-fire-evacuates-buildings-after-natural-gas-leak-near-first-hill-hospital/5KV7PVP2IZGGJAY5STTIMGRJLY/",
+   "source": "KIRO 7 News Seattle",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm74hCFJJrjOO3MHISxGJ74fk6XFu4ocZZ6zP3KxuHvtu2OjvmJVDBKdhZ43c"
+  },
+  {
+   "term": "bowl games",
+   "traffic": "2000+",
+   "headline": "The Independence Bowl was a beautiful disaster that proved we simply can not quit bowl season",
+   "url": "https://www.foxnews.com/outkick-sports/independence-bowl-beautiful-disaster-proved-simply-cannot-quit-bowl-season",
+   "source": "Fox News",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDEF-45khsA14FGFD-PBY6nqnKDxVcREA1tcHTE5BSY5x0TQfGqZKm4QCsiU0"
+  },
+  {
+   "term": "olympiacos f.c. vs aek athens f.c. standings",
+   "traffic": "500+",
+   "headline": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
+   "url": "https://www.bbc.com/sport/football/live/c9e858gne77gt",
+   "source": "BBC",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+  },
+  {
+   "term": "georgetown vs uconn",
    "traffic": "1000+",
-   "headline": "“My Soulmate” – Cooper Flagg Receives Adorable Birthday Wish From Girlfriend Arianna Roberson as Mavs Star Turns 20",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/soulmate-cooper-flagg-receives-adorable-160139694.html",
-   "source": "Yahoo Sports",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIakj6igTj5Y9QBUMK8nsGUHo57bNDX0lxFSUazZE39_a8SUsJDv6hJ0ZHCpw"
+   "headline": "3 keys to the game: UConn men's basketball team vs. Georgetown",
+   "url": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/georgetown-vs-uconn-3-keys-to-the-game-big-east-22594338.php",
+   "source": "CT Insider",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpfqUMvaSjxCmJYNdcId0OovesrFI7rlF88xex3cUkQHBK8Ii0PD_OXVMlPE8"
+  },
+  {
+   "term": "faizon brandon",
+   "traffic": "500+",
+   "headline": "Tennessee WR Travis Smith Jr. plans to enter transfer portal",
+   "url": "https://247sports.com/college/tennessee/article/travis-smith-jr-tennessee-vols-wr-plans-to-enter-transfer-portal-294789438/",
+   "source": "247Sports",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWkhjF-ln9lAbQE2Qqhakgzyq97uVFRsGX0X8smWBG0vadNV4Qy7Nbq4oju_Q"
+  },
+  {
+   "term": "russo brothers avengers doomsday interview",
+   "traffic": "1000+",
+   "headline": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
+   "url": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/",
+   "source": "Comic Book Resources",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTICxysPcTif_-Ku_9HBhczXr7575GxFFRkywa9XP43KQ-5i0yIdOjQnyz7rG4"
+  },
+  {
+   "term": "cooper rush",
+   "traffic": "2000+",
+   "headline": "Steelers make multiple roster moves",
+   "url": "https://www.steelers.com/news/steelers-make-multiple-roster-moves-x6112",
+   "source": "Steelers.com",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY"
   },
   {
    "term": "bears injury report",
@@ -19,18 +67,10 @@
   {
    "term": "joel huiqui",
    "traffic": "500+",
-   "headline": "Rechazan al Bicampeon de la Liga MX, golpe al Cruz Azul y a Joel Huiqui",
-   "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/23/rechazan-bicampeon-liga-mx-golpe-cruz-azul-joel-huiqui.html",
-   "source": "MARCA",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwaIzQMRjXNzI5MSyOG81CV-bWg_VyxpOTHSAUzRZtz-Rr9E7RiDNu5ex_-nY"
-  },
-  {
-   "term": "ohio basketball",
-   "traffic": "500+",
-   "headline": "Ohio vs Robert Morris Prediction 12/23/2026 Today’s College Basketball Picks",
-   "url": "https://pickdawgz.com/college-basketball-picks/ohio-vs-robert-morris-prediction-12-23-2026-todays-college-basketball-picks/",
-   "source": "PickDawgz",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjZeOgpwgHZs2HQiKpre2dhxXtfJ6pCK9sfypd0ByrH5OiW4hJO1KEZAErfgY"
+   "headline": "Calendario de Cruz Azul Femenil: los partidos más importantes de La Máquina rumbo al Clausura 2027",
+   "url": "https://www.infobae.com/mexico/deportes/2026/12/23/calendario-de-cruz-azul-femenil-los-partidos-mas-importantes-de-la-maquina-rumbo-al-clausura-2027/",
+   "source": "Infobae",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFX2a6n3Qe0yQkEVjR8PKlTMPwdfkvtrTSdghg0dIzHNRS92fw966joY7nFjk"
   },
   {
    "term": "tom dundon",
@@ -38,51 +78,11 @@
    "headline": "Rogue of the Year: Tom Dundon",
    "url": "https://www.wweek.com/news/2026/12/23/rogue-of-the-year-tom-dundon/",
    "source": "Willamette Week",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSL1NFhgbZmYJbGqxaBslgwz92GVk232bMXBp2bTDrVE_GXrLWuokYwiIF23ag"
-  },
-  {
-   "term": "steelers tight end contract ended",
-   "traffic": "1000+",
-   "headline": "Steelers tight end terminates contract with team",
-   "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179992/steelers-tight-end-terminates-contract-with-team",
-   "source": "Behind the Steel Curtain",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBld5ljyIPO4bUEq2wJs5_C7pqN8tlPBJPfgAApwOBAaBRPF2y7nOCcm9jRaw"
-  },
-  {
-   "term": "cybercab",
-   "traffic": "500+",
-   "headline": "Tesla delivers first Cybercab to private individual",
-   "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
-   "source": "Yahoo Finance",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9rvW6YScQtxw9oMxgsk-tQ_pNZUw-G2I2rrga_6stnLncU1iX9LqxuoMKFhk"
-  },
-  {
-   "term": "jax state football",
-   "traffic": "2000+",
-   "headline": "Iowa vs. Notre Dame (Jan 1, 2027) Live Score",
-   "url": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
-   "source": "ESPN",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5YtTsdnWFOaT7EJrI-wD096ey856XULLJpY8zO3Pcjxx4919bYcowtEji6dc"
-  },
-  {
-   "term": "lunch winfield",
-   "traffic": "1000+",
-   "headline": "Lunch time: How Louisiana football's Lunch Winfield got his name",
-   "url": "https://www.theadvertiser.com/story/sports/college/ul/2026/12/23/lunch-winfield-name-louisiana-football/93363879007/",
-   "source": "The Daily Advertiser | Lafayette, Louisiana",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKLzB3KRpLEfmHwfBe7XqhvQQyBmtYVQ6fymB7z0h9UAElGRseuolJ2Igm-y8"
-  },
-  {
-   "term": "adam silver",
-   "traffic": "200+",
-   "headline": "NBA Christmas Day 2026: LeBron, Curry, Wembanyama and Jokić in action - schedule and how to watch live",
-   "url": "https://www.olympics.com/en/news/nba-christmas-day-2026-schedule-game-times-fixtures-how-to-watch-live",
-   "source": "Olympics",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMupyUSdU3qOOBAY-8tjzx6JE4jg51JS-QD2arZPtu9TDuwp7j-oUsemQL9Oo"
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn0c_TKaesSmfP0fkgv-Np9lSRZIurqCohxLYC5W7gBzKAen2sXdSXgfMHiVE"
   }
  ],
- "trends_ent": 1,
- "trends_at": "2026-12-23T20:00+00:00",
+ "trends_ent": 2,
+ "trends_at": "2026-12-23T20:42+00:00",
  "songs": [
   {
    "name": "All I Want for Christmas Is You",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2026-12-23T20:00+00:00",
+ "songs_at": "2026-12-23T20:42+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2026-12-23T20:00+00:00"
+ "albums_at": "2026-12-23T20:42+00:00"
 }
