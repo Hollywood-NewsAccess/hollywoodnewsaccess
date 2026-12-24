@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Travis Scott Puts GTA VI’s Lucia in the Driver’s Seat: Manni L. Perez Stars in His ‘Burn This S— Down’ Video",
+   "dek": "The actress who spent nearly a decade becoming Lucia trades the game for Miami. But some fans are asking where Jason went. Are you Team Travis or Team Jason?",
+   "url": "travis-scott-burn-this-down-video-gta-vi-lucia-manni-l-perez.html",
+   "section": "music",
+   "tag": "Music",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-23",
+   "image": "img/travis-scott-gta-hna-photo-web.jpg",
+   "photo_author": "Photo: Frank Schwichtenberg, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/travis-scott-gta-hna-photo-card.jpg"
+  },
+  {
    "title": "Taylor Swift Walks Into the Arrowhead Announcers’ Booth With About $800 in Cash and Plays Santa for the Crew",
    "dek": "The Chiefs lost by three. The people packing up the gear still went home with a Christmas story. What’s the best tip you ever got?",
    "url": "taylor-swift-arrowhead-stadium-crew-800-cash-christmas-gifts-chiefs.html",
