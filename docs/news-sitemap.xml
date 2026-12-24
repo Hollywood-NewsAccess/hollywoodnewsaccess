@@ -24,17 +24,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://hollywoodnewsaccess.com/britney-spears-defends-justin-timberlake-regrets-memoir-business-purposes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:52:00Z</news:publication_date>
-      <news:title>Britney Spears Defends Justin Timberlake and Regrets Her Own Memoir: ‘I Really Did It for Business Purposes’</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/clint-eastwood-dies-96-dirty-harry-unforgiven-carmel-ranch.html</loc>
     <news:news>
       <news:publication>
@@ -87,6 +76,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T19:59:00Z</news:publication_date>
       <news:title>Taylor Swift Walks Into the Arrowhead Announcers’ Booth With About $800 in Cash and Plays Santa for the Crew</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/travis-scott-burn-this-down-video-gta-vi-lucia-manni-l-perez.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:55:00Z</news:publication_date>
+      <news:title>Travis Scott Puts GTA VI’s Lucia in the Driver’s Seat: Manni L. Perez Stars in His ‘Burn This S— Down’ Video</news:title>
     </news:news>
   </url>
 </urlset>
