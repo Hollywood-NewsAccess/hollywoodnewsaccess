@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Bruce Willis Can No Longer Say ‘Yippee-Ki-Yay,’ and Wife Emma Is Taking the Fight to Congress",
+   "dek": "The line that made him a legend is gone, taken by dementia. Emma Heming Willis is turning that loss into a push for answers. Is ‘Die Hard’ on your Christmas list this year?",
+   "url": "bruce-willis-can-no-longer-say-yippee-ki-yay-emma-heming-willis-congress-ftd-registry.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-24",
+   "image": "img/bruce-willis-line-hna-photo-web.jpg",
+   "photo_author": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 3.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/bruce-willis-line-hna-photo-card.jpg"
+  },
+  {
    "title": "Travis Scott Puts GTA VI’s Lucia in the Driver’s Seat: Manni L. Perez Stars in His ‘Burn This S— Down’ Video",
    "dek": "The actress who spent nearly a decade becoming Lucia trades the game for Miami. But some fans are asking where Jason went. Are you Team Travis or Team Jason?",
    "url": "travis-scott-burn-this-down-video-gta-vi-lucia-manni-l-perez.html",
