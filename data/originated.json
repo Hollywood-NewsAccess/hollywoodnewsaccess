@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Rauw Alejandro Is a Dad, and He Has a Message for Anyone Mad He Kept It Quiet: ‘I’m Not an Influencer’",
+   "dek": "He kept a whole baby boy off the internet, then shared the family photos for Christmas. Do stars owe fans that kind of news?",
+   "url": "rauw-alejandro-baby-boy-valeria-alejandra-im-not-an-influencer-private-life.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-24",
+   "image": "img/rauw-alejandro-son-hna-photo-web.jpg",
+   "photo_author": "Photo: Eric Alvarez, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 2.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/rauw-alejandro-son-hna-photo-card.jpg"
+  },
+  {
    "title": "‘Emily in Paris’ Is Over: Who Emily Finally Picks, and Why Darren Star Won’t Rule Out More",
    "dek": "Spoilers ahead! Netflix dropped the final season on Christmas Eve, and six years of will-they-won’t-they got an answer. Did Emily choose right?",
    "url": "emily-in-paris-series-finale-ending-who-does-emily-choose-gabriel-darren-star-movie.html",
