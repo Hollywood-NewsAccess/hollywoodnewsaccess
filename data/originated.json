@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Hilary Swank, 52, Shows Off Baby No. 3 on Christmas Day: ‘Best Christmas Gift Ever’",
+   "dek": "Her 3-year-old twins kept asking if it was Christmas yet, because that’s when the baby was coming. What’s the best Christmas gift you ever got?",
+   "url": "hilary-swank-52-welcomes-third-baby-christmas-day-best-christmas-gift-ever-philip-schneider.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-25",
+   "image": "img/hilary-swank-third-baby-hna-photo-web.jpg",
+   "photo_author": "Photo: Dick Thomas Johnson, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/hilary-swank-third-baby-hna-photo-card.jpg"
+  },
+  {
    "title": "‘Bridgerton’ Season 5 Lands May 13, and Francesca and Michaela Finally Get Their Love Story",
    "dek": "Netflix dropped the first look on Christmas morning, and all eight episodes are coming at once. Binge it in a night or make it last?",
    "url": "bridgerton-season-5-release-date-may-13-2027-francesca-michaela-first-look-hannah-dodd-masali-baduza.html",
