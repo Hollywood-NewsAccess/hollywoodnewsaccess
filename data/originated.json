@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "King Charles Leads the Royals to Church on Christmas Morning, but Queen Camilla Stays Home With the Flu",
+   "dek": "William, Kate and all three kids made the Sandringham walk. The queen, on doctors’ orders, did not. Which royal Christmas look was your favorite?",
+   "url": "king-charles-leads-royals-sandringham-christmas-day-2026-queen-camilla-flu-william-kate.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-25",
+   "image": "img/king-charles-christmas-walk-hna-photo-web.jpg",
+   "photo_author": "Photo: The White House, public domain, via Wikimedia Commons",
+   "photo_licence": "Public domain via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/king-charles-christmas-walk-hna-photo-card.jpg"
+  },
+  {
    "title": "Princess Kate’s Christmas Eve Message Is for Anyone Having a Hard Year: The Greatest Gift Is ‘Simply to Be There’",
    "dek": "Two years after her own cancer treatment, she talks about the courage it takes to accept help. Who showed up for you this year?",
    "url": "princess-kate-christmas-eve-message-2026-together-at-christmas-human-connection-simply-to-be-there.html",
