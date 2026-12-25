@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "‘Bridgerton’ Season 5 Lands May 13, and Francesca and Michaela Finally Get Their Love Story",
+   "dek": "Netflix dropped the first look on Christmas morning, and all eight episodes are coming at once. Binge it in a night or make it last?",
+   "url": "bridgerton-season-5-release-date-may-13-2027-francesca-michaela-first-look-hannah-dodd-masali-baduza.html",
+   "section": "tv",
+   "tag": "TV & Streaming",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-25",
+   "image": "img/bridgerton-season-5-hna-photo-web.jpg",
+   "photo_author": "Photo: US Luxury, CC BY 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 3.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/bridgerton-season-5-hna-photo-card.jpg"
+  },
+  {
    "title": "King Charles Leads the Royals to Church on Christmas Morning, but Queen Camilla Stays Home With the Flu",
    "dek": "William, Kate and all three kids made the Sandringham walk. The queen, on doctors’ orders, did not. Which royal Christmas look was your favorite?",
    "url": "king-charles-leads-royals-sandringham-christmas-day-2026-queen-camilla-flu-william-kate.html",
