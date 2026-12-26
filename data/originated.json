@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Pink and Carey Hart Share Christmas 17 Days After Divorce Filing",
+   "dek": "One tree, one family photo and one very Pink caption. Could you spend the holidays with your ex?",
+   "url": "pink-carey-hart-spend-christmas-together-kids-after-divorce-filing-ya-filthy-animals.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-26",
+   "image": "img/pink-carey-hart-christmas-hna-photo-web.jpg",
+   "photo_author": "Photo: AirB-AV, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/pink-carey-hart-christmas-hna-photo-card.jpg"
+  },
+  {
    "title": "J.K. Rowling Tells ‘Harry Potter’ Fans: ‘You Will Love the New Snape’",
    "dek": "Her family gave HBO’s new series four 10s and a 12 on Christmas Day. Have you watched yet, and what’s your score?",
    "url": "jk-rowling-family-rates-new-harry-potter-hbo-series-10-out-of-10-new-snape-paapa-essiedu.html",
