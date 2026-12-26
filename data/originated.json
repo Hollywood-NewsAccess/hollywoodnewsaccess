@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "J.K. Rowling Tells ‘Harry Potter’ Fans: ‘You Will Love the New Snape’",
+   "dek": "Her family gave HBO’s new series four 10s and a 12 on Christmas Day. Have you watched yet, and what’s your score?",
+   "url": "jk-rowling-family-rates-new-harry-potter-hbo-series-10-out-of-10-new-snape-paapa-essiedu.html",
+   "section": "tv",
+   "tag": "TV & Streaming",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-25",
+   "image": "img/jk-rowling-harry-potter-series-hna-photo-web.jpg",
+   "photo_author": "Photo: Martin Kraft, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/jk-rowling-harry-potter-series-hna-photo-card.jpg"
+  },
+  {
    "title": "Hilary Swank, 52, Shows Off Baby No. 3 on Christmas Day: ‘Best Christmas Gift Ever’",
    "dek": "Her 3-year-old twins kept asking if it was Christmas yet, because that’s when the baby was coming. What’s the best Christmas gift you ever got?",
    "url": "hilary-swank-52-welcomes-third-baby-christmas-day-best-christmas-gift-ever-philip-schneider.html",
