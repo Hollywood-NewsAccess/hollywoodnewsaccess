@@ -46,6 +46,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://hollywoodnewsaccess.com/jk-rowling-family-rates-new-harry-potter-hbo-series-10-out-of-10-new-snape-paapa-essiedu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:56:00+00:00</news:publication_date>
+      <news:title>J.K. Rowling Tells ‘Harry Potter’ Fans: ‘You Will Love the New Snape’</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://hollywoodnewsaccess.com/king-charles-leads-royals-sandringham-christmas-day-2026-queen-camilla-flu-william-kate.html</loc>
     <news:news>
       <news:publication>
@@ -76,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T23:51:00Z</news:publication_date>
       <news:title>Rauw Alejandro Is a Dad, and He Has a Message for Anyone Mad He Kept It Quiet: ‘I’m Not an Influencer’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://hollywoodnewsaccess.com/travis-scott-burn-this-down-video-gta-vi-lucia-manni-l-perez.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T03:55:00Z</news:publication_date>
-      <news:title>Travis Scott Puts GTA VI’s Lucia in the Driver’s Seat: Manni L. Perez Stars in His ‘Burn This S— Down’ Video</news:title>
     </news:news>
   </url>
 </urlset>
