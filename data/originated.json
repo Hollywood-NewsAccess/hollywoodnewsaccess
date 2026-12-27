@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Jessica Simpson and Ex Eric Johnson Reunite for Christmas in Matching Plaid Pajamas",
+   "dek": "Her dad shared the family photo and called it “the best Christmas ever.” Nearly two years after the split, would you do the same for your kids?",
+   "url": "jessica-simpson-eric-johnson-reunite-christmas-2026-matching-plaid-pajamas-joe-simpson-photo.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-27",
+   "image": "img/jessica-simpson-christmas-hna-photo-web.jpg",
+   "photo_author": "Photo: Lindsey Turner, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/jessica-simpson-christmas-hna-photo-card.jpg"
+  },
+  {
    "title": "Zakk Wylde’s Guitar-Only National Anthem Split NFL Fans on Christmas. His Answer? A Great Big Thank-You",
    "dek": "No singer, no words, just one loud guitar. Some fans called it “disrespectful” and others called him a national treasure. Which side are you on?",
    "url": "zakk-wylde-electric-guitar-national-anthem-seahawks-rams-christmas-backlash-thank-you.html",
