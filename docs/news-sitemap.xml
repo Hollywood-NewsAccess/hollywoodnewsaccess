@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://hollywoodnewsaccess.com/bridgerton-season-5-release-date-may-13-2027-francesca-michaela-first-look-hannah-dodd-masali-baduza.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T19:52:00Z</news:publication_date>
-      <news:title>‘Bridgerton’ Season 5 Lands May 13, and Francesca and Michaela Finally Get Their Love Story</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/doja-cat-girljunk-mixtape-surprise-release-20-tracks-leaks-day-after-christmas.html</loc>
     <news:news>
       <news:publication>
@@ -21,6 +10,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T23:51:00+00:00</news:publication_date>
       <news:title>Doja Cat Drops a Surprise 20-Track Mixtape the Day After Christmas: ‘These Are All Leaks’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/frank-ocean-new-christmas-song-taylor-russell-voicemail-instagram-december-27-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:53:00+00:00</news:publication_date>
+      <news:title>Frank Ocean Drops His First New Song Since 2020, and Taylor Russell Is on the Voicemail</news:title>
     </news:news>
   </url>
   <url>
