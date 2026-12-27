@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Frank Ocean Drops His First New Song Since 2020, and Taylor Russell Is on the Voicemail",
+   "dek": "It is a Christmas song, it arrived two days late, and it has no title. After nearly seven years, was it worth the wait?",
+   "url": "frank-ocean-new-christmas-song-taylor-russell-voicemail-instagram-december-27-2026.html",
+   "section": "music",
+   "tag": "Music",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-27",
+   "image": "img/frank-ocean-song-hna-photo-web.jpg",
+   "photo_author": "Photo: Andras Ladocsi, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0 via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/frank-ocean-song-hna-photo-card.jpg",
+   "revenue_angle": "Music fans; sponsor slot for vinyl, headphones and streaming"
+  },
+  {
    "title": "Jessica Simpson and Ex Eric Johnson Reunite for Christmas in Matching Plaid Pajamas",
    "dek": "Her dad shared the family photo and called it “the best Christmas ever.” Nearly two years after the split, would you do the same for your kids?",
    "url": "jessica-simpson-eric-johnson-reunite-christmas-2026-matching-plaid-pajamas-joe-simpson-photo.html",
