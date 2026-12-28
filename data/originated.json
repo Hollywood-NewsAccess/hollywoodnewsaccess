@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Zac Brown and Kendra Scott Split Seven Months After Their Greek Wedding",
+   "dek": "He called her ‘my person’ in April. They said ‘I do’ in May. Now the country star and the jewelry queen say two states was one too many. Can long-distance love ever work?",
+   "url": "zac-brown-kendra-scott-split-seven-months-after-greece-wedding.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-28",
+   "image": "img/zac-brown-split-hna-photo-web.jpg",
+   "photo_author": "Photo: Sgt. 1st Class Brittany Primavera/U.S. Army, public domain, via Wikimedia Commons",
+   "photo_licence": "Public domain via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/zac-brown-split-hna-photo-card.jpg",
+   "revenue_angle": "Country music and jewelry fans; sponsor slot for dating, jewelry and concert brands"
+  },
+  {
    "title": "Mariah Carey Hits Week 26 at No. 1 as Christmas Songs Swallow the Entire Top 49",
    "dek": "You have to go all the way down to No. 50 to find a song that isn’t about Christmas. Is Mariah still the queen, or are you ready for a break?",
    "url": "mariah-carey-all-i-want-for-christmas-26th-week-no-1-record-49-holiday-songs-hot-100.html",
