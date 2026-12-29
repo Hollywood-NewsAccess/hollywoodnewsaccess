@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Gigi Hadid and Bradley Cooper’s First Collab Is Here, and It’s a Cashmere Hat for His Cheesesteak Shop",
+   "dek": "Her fashion label. His sandwich counter. One very soft beanie. After three quiet years together, is this the closest they have come to a couple’s announcement?",
+   "url": "gigi-hadid-bradley-cooper-first-collaboration-cashmere-beanies-danny-coops-cheesesteaks.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-28",
+   "image": "img/hadid-cooper-hats-hna-photo-web.jpg",
+   "photo_author": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/hadid-cooper-hats-hna-photo-card.jpg",
+   "revenue_angle": "Fashion and food fans; sponsor slot for winter accessories and sandwich shops"
+  },
+  {
    "title": "Zac Brown and Kendra Scott Split Seven Months After Their Greek Wedding",
    "dek": "He called her ‘my person’ in April. They said ‘I do’ in May. Now the country star and the jewelry queen say two states was one too many. Can long-distance love ever work?",
    "url": "zac-brown-kendra-scott-split-seven-months-after-greece-wedding.html",
