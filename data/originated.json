@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "‘The Wire’ Stars Reunited in Harlem for a Photo Shoot. Then a Woman Told Them the Police Had Been Called",
+   "dek": "They had permission to be on that stoop. Twenty years after Season 4, one star says “the irony isn’t lost on us.” What would you have said to her?",
+   "url": "the-wire-season-4-cast-reunion-harlem-photo-shoot-woman-calls-police-julito-mccullum.html",
+   "section": "tv",
+   "tag": "TV & Streaming",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-29",
+   "image": "img/the-wire-reunion-hna-photo-web.jpg",
+   "photo_author": "Photo: Everwest, CC BY 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/the-wire-reunion-hna-photo-card.jpg",
+   "revenue_angle": "TV nostalgia fans; no ads beside this story, sponsor the TV section instead"
+  },
+  {
    "title": "Gigi Hadid and Bradley Cooper’s First Collab Is Here, and It’s a Cashmere Hat for His Cheesesteak Shop",
    "dek": "Her fashion label. His sandwich counter. One very soft beanie. After three quiet years together, is this the closest they have come to a couple’s announcement?",
    "url": "gigi-hadid-bradley-cooper-first-collaboration-cashmere-beanies-danny-coops-cheesesteaks.html",
