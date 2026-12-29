@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "The Killers’ Dave Keuning Needs Heart Surgery Weeks After a Stroke He Had a 40% Chance of Surviving",
+   "dek": "Doctors plan to close two holes in his heart. His wife, still in a wheelchair after jumping from a window to escape armed robbers, has one wish for 2027.",
+   "url": "dave-keuning-heart-surgery-two-holes-stroke-killers-guitarist-wife-emilie-hardest-year.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-29",
+   "image": "img/keuning-heart-hna-photo-web.jpg",
+   "photo_author": "Photo: Denhud, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 3.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/keuning-heart-hna-photo-card.jpg",
+   "revenue_angle": "Rock fans; no ads or affiliate links beside this health story, sponsor the Music section instead"
+  },
+  {
    "title": "Clint Eastwood Gave His Daughter a Film Camera. She Just Shared the Last Photo She Took of Him With It",
    "dek": "“We never said goodbye.” Francesca Eastwood opens up six days after losing her dad at 96. Which Clint moment stays with you?",
    "url": "francesca-eastwood-last-photo-clint-eastwood-film-camera-never-said-goodbye-tribute.html",
