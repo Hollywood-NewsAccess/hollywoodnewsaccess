@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "Clint Eastwood Gave His Daughter a Film Camera. She Just Shared the Last Photo She Took of Him With It",
+   "dek": "“We never said goodbye.” Francesca Eastwood opens up six days after losing her dad at 96. Which Clint moment stays with you?",
+   "url": "francesca-eastwood-last-photo-clint-eastwood-film-camera-never-said-goodbye-tribute.html",
+   "section": "celebrity",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-29",
+   "image": "img/francesca-eastwood-hna-photo-web.jpg",
+   "photo_author": "Photo: Lance Cpl. Melissa I. Ugalde, U.S. Marine Corps, public domain, via Wikimedia Commons",
+   "photo_licence": "Public domain, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/francesca-eastwood-hna-photo-card.jpg",
+   "revenue_angle": "Classic film fans; no ads or shopping links beside a death story, sponsor the Celebrity section instead"
+  },
+  {
    "title": "‘The Wire’ Stars Reunited in Harlem for a Photo Shoot. Then a Woman Told Them the Police Had Been Called",
    "dek": "They had permission to be on that stoop. Twenty years after Season 4, one star says “the irony isn’t lost on us.” What would you have said to her?",
    "url": "the-wire-season-4-cast-reunion-harlem-photo-shoot-woman-calls-police-julito-mccullum.html",
