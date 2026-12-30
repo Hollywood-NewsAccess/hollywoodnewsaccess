@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "‘I Haven’t Stopped Smiling in Months’: Zach Bryan and Wife Samantha Are Expecting Their First Baby",
+   "dek": "The country star shared the news with beach photos, and a sweet story about the night they met. Boy or girl, what’s your guess?",
+   "url": "zach-bryan-samantha-leonard-expecting-first-baby-anniversary-spain-instagram.html",
+   "section": "love",
+   "tag": "Love & Family",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-30",
+   "image": "img/zach-bryan-baby-hna-photo-web.jpg",
+   "photo_author": "Photo: Katrina Paisano, attribution license, via Wikimedia Commons",
+   "photo_licence": "Attribution license, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/zach-bryan-baby-hna-photo-card.jpg",
+   "revenue_angle": "Concert tickets for the 2027 stadium tour (affiliate); sponsor slot for the Love & Family section"
+  },
+  {
    "title": "‘I Can’t Out-Maggie Maggie’: Harry Potter’s New McGonagall Has a Piece of Maggie Smith Sewn Into Her Costume",
    "dek": "Janet McTeer never rewatched the original. She did something sweeter. Who is your forever Professor McGonagall?",
    "url": "janet-mcteer-mcgonagall-harry-potter-hbo-maggie-smith-blouse-costume-tribute.html",
