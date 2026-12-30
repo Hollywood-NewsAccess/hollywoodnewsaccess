@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://hollywoodnewsaccess.com/amelia-gray-hamlin-engaged-nicolai-marciano-guess-lisa-rinna-beach-proposal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
+      <news:title>‘They’re Engaged!!!!!’: Lisa Rinna’s Daughter Amelia Gray Says Yes to Guess Heir Nicolai Marciano</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://hollywoodnewsaccess.com/chevy-chase-drops-out-national-lampoon-live-ubs-arena-heart-issue-on-the-mend.html</loc>
     <news:news>
       <news:publication>
@@ -65,17 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T03:50:00+00:00</news:publication_date>
       <news:title>‘The Wire’ Stars Reunited in Harlem for a Photo Shoot. Then a Woman Told Them the Police Had Been Called</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://hollywoodnewsaccess.com/zac-brown-kendra-scott-split-seven-months-after-greece-wedding.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T23:51:00+00:00</news:publication_date>
-      <news:title>Zac Brown and Kendra Scott Split Seven Months After Their Greek Wedding</news:title>
     </news:news>
   </url>
   <url>
