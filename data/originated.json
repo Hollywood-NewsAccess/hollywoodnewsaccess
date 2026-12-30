@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "‘I Can’t Out-Maggie Maggie’: Harry Potter’s New McGonagall Has a Piece of Maggie Smith Sewn Into Her Costume",
+   "dek": "Janet McTeer never rewatched the original. She did something sweeter. Who is your forever Professor McGonagall?",
+   "url": "janet-mcteer-mcgonagall-harry-potter-hbo-maggie-smith-blouse-costume-tribute.html",
+   "section": "tv",
+   "tag": "TV",
+   "byline": "Hollywood News Access",
+   "date": "2026-12-30",
+   "image": "img/janet-mcteer-hna-photo-web.jpg",
+   "photo_author": "Photo: Siebbi, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 3.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "social_image": "img/janet-mcteer-hna-photo-card.jpg",
+   "revenue_angle": "Harry Potter books and gifts (affiliate); sponsor slot for the TV section"
+  },
+  {
    "title": "‘On the Mend Still’: Chevy Chase Drops Out of National Lampoon’s Big Anniversary Show Over His Health",
    "dek": "The 83-year-old was set to take the hot seat for a roast on January 2. His wife says a “small heart issue” cost him his appetite. What’s your favorite Clark Griswold moment?",
    "url": "chevy-chase-drops-out-national-lampoon-live-ubs-arena-heart-issue-on-the-mend.html",
