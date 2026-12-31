@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "section": "celebrity",
+   "date": "2026-12-31",
+   "image": "img/kiefer-sutherland-charged-hna-photo-web.jpg",
+   "photo_author": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Kiefer Sutherland Is Charged With Three Misdemeanors Over a Late-Night Uber Ride. He Says It Was Self-Defense",
+   "dek": "The ‘24’ star was arrested in January. On New Year’s Eve, Los Angeles prosecutors filed the case. His court date is January 27. What do you make of it?",
+   "url": "kiefer-sutherland-charged-three-misdemeanors-uber-driver-january-27-arraignment.html",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "disclosure": "",
+   "social_image": "img/kiefer-sutherland-charged-hna-photo-card.jpg",
+   "revenue_angle": "None: court story, no affiliate links"
+  },
+  {
    "section": "music",
    "date": "2026-12-31",
    "image": "img/lana-del-rey-two-albums-hna-photo-web.jpg",
