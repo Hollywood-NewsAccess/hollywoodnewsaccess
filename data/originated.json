@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "title": "DJ Matari Turns “Make the Night Move” Into a Merch Drop as DJMatari.com Goes Live",
+   "dek": "The R&B love song has its own six-piece collection: tee, hoodie, cap, tote and poster. Fans can hear the single and reserve the first drop now at DJMatari.com.",
+   "url": "dj-matari-make-the-night-move-merch-drop-press-release.html",
+   "section": "music",
+   "tag": "Press Release",
+   "byline": "Press release · PR STARPOWER Publishing",
+   "date": "2026-12-31",
+   "image": "img/dj-matari-2026/make-the-night-move-cover.jpg",
+   "photo_author": "Courtesy of DJ Matari / PR STARPOWER",
+   "photo_licence": "Client-supplied, courtesy of DJ Matari / PR STARPOWER",
+   "no_lede": true,
+   "signed_off_by": "Terry Bryant (directed in chat, Dec 31, 2026)",
+   "disclosure": "",
+   "embargo": ""
+  },
+  {
    "section": "celebrity",
    "date": "2026-12-31",
    "image": "img/ashley-judd-sober-hna-photo-web.jpg",
