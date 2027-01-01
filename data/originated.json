@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "section": "music",
+   "date": "2027-01-01",
+   "image": "img/swift-rockin-eve-hna-photo-web.jpg",
+   "photo_author": "Photo: iHeartRadioCA, CC BY 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 3.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Taylor Swift Popped Up 30 Minutes Before Midnight on ‘Rockin’ Eve,’ and Swifties Think One Word Was a Clue",
+   "dek": "She was home on the couch. She still stole the show. Now fans are stuck on how she said “high hopes.” Easter egg, or just a happy New Year?",
+   "url": "taylor-swift-surprise-video-new-years-rockin-eve-2027-high-hopes-good-vibes-easter-egg.html",
+   "tag": "Music",
+   "byline": "Hollywood News Access",
+   "disclosure": "",
+   "social_image": "img/swift-rockin-eve-hna-photo-card.jpg",
+   "revenue_angle": "Amazon link (The Life of a Showgirl); Grammy week sponsor slots"
+  },
+  {
    "section": "celebrity",
    "date": "2027-01-01",
    "image": "img/new-year-2027-hna-photo-web.jpg",
