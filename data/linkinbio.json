@@ -20,6 +20,10 @@
    "url": "index.html"
   },
   {
+   "label": "Send a press release, from $99",
+   "url": "pressroom.html#distribute"
+  },
+  {
    "label": "Shop Hollywood News Access",
    "url": "shop.html"
   },
@@ -54,6 +58,10 @@
    "Award-season capsules"
   ],
   "now": [
+   {
+    "label": "Send a press release, from $99",
+    "url": "pressroom.html#distribute"
+   },
    {
     "label": "New for 2027: reserve the DJ Matari New Year’s drop, from our founder Terry Bryant",
     "url": "https://djmatari.com/shop.html"
