@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://hollywoodnewsaccess.com/amelia-gray-hamlin-engaged-nicolai-marciano-guess-lisa-rinna-beach-proposal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hollywood News Access</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
-      <news:title>‘They’re Engaged!!!!!’: Lisa Rinna’s Daughter Amelia Gray Says Yes to Guess Heir Nicolai Marciano</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://hollywoodnewsaccess.com/andy-cohen-engaged-kevin-sobieski-beach-proposal-new-years-eve-2026.html</loc>
     <news:news>
       <news:publication>
@@ -54,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T16:04:22+00:00</news:publication_date>
       <news:title>DJ Matari Turns “Make the Night Move” Into a Merch Drop as DJMatari.com Goes Live</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://hollywoodnewsaccess.com/evangeline-lilly-divorce-norman-kali-16-years-substack-lost-ant-man-star.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hollywood News Access</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:53:00+00:00</news:publication_date>
+      <news:title>‘Sleep Doesn’t Come Easy’: ‘Lost’ Star Evangeline Lilly Says She’s Divorced After 16 Years With Norman Kali</news:title>
     </news:news>
   </url>
   <url>
