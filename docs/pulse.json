@@ -1,12 +1,28 @@
 {
  "trends": [
   {
+   "term": "new movies to stream",
+   "traffic": "1000+",
+   "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+   "url": "https://www.forbes.com/sites/erikkain/2027/01/01/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+   "source": "Forbes",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXTss0RTeRinXmtEOHsBBsskFQB6f3zQQnaqdPDHTA1KSMxqNX7uaHUA2-9_8"
+  },
+  {
    "term": "best movies to stream right now",
-   "traffic": "10000+",
+   "traffic": "5000+",
    "headline": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
    "url": "https://variety.com/lists/best-movies-streaming-january-2027/",
    "source": "Variety",
    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWHdez-Ys5KmIol7d36sS6RROOtb6PLjaMBbBIMyoiTI9P993VMK-r1qW-Zq4"
+  },
+  {
+   "term": "pete townshend new album news",
+   "traffic": "500+",
+   "headline": "The Who to return with first album in nearly eight years in 2027",
+   "url": "https://www.bbc.com/news/articles/cmqll2v049xvo",
+   "source": "BBC",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg8Sb8t1I2bVR8-z_ObBhAzzMHGjDYKhdfLdCyIwcAp1orUMiIHkF2hLUAGB4"
   },
   {
    "term": "best movies of 2026",
@@ -17,14 +33,6 @@
    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRulFEzaGAKObo9qSSB35QxPphqYSkF5HpYbCnj86PJXepA3yx7Q6KAtxxWfgA"
   },
   {
-   "term": "pete townshend new album news",
-   "traffic": "200+",
-   "headline": "The Who to return with first album in nearly eight years in 2027",
-   "url": "https://www.bbc.com/news/articles/cmqll2v049xvo",
-   "source": "BBC",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg8Sb8t1I2bVR8-z_ObBhAzzMHGjDYKhdfLdCyIwcAp1orUMiIHkF2hLUAGB4"
-  },
-  {
    "term": "best movies on netflix right now",
    "traffic": "2000+",
    "headline": "5 movies on Netflix right now that are worth the watch",
@@ -33,56 +41,48 @@
    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsjd3zsujZJA6Zc-ECsqo-HJATHOPGzYgVWWctYOxSFO4GJspkIY1kYHGri_o"
   },
   {
+   "term": "magic vs pistons",
+   "traffic": "1000+",
+   "headline": "Orlando Magic vs Detroit Pistons Prediction, Picks & Odds | NBA Friday",
+   "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-detroit-pistons-prediction-odds-6020081/",
+   "source": "Sportsgambler",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKarEcPLp59jFJq6OADCo5Xk-sdV0QrIZGaI1i3ZtpsmWOemHtzu5LmXEL87w"
+  },
+  {
+   "term": "trump truth social",
+   "traffic": "500+",
+   "headline": "Opinion | Trump’s Truth Social posts aren’t perks for paying subscribers. They belong to the public.",
+   "url": "https://www.ms.now/opinion/trump-truth-social-cuba-public-records",
+   "source": "MS NOW",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-MqaypPFoeQHBSJBrRqj1x1-fMQ0EaDxs6dlg5LwgQX__nlq2JJVx_rrQ-tY"
+  },
+  {
+   "term": "pittsburgh penguins",
+   "traffic": "1000+",
+   "headline": "Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting",
+   "url": "https://www.espn.com/nhl/story/_/id/50940498/evgeni-malkin-dress-vs-wild-missed-meeting",
+   "source": "ESPN",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEz6ur7UyiYEbr39kUjsGvYIYoVTnRvpr6w5u07r7heLjv5VvqRAO0osr0aNY"
+  },
+  {
+   "term": "jennifer griffin",
+   "traffic": "200+",
+   "headline": "Pete Hegseth’s dad mocked for defending son and Trump on Cuba",
+   "url": "https://www.the-independent.com/news/world/americas/us-politics/pete-hegseth-dad-brian-cuba-strikes-b3109743.html",
+   "source": "The Independent",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTijhqhA7qnFdDTMjh9Cu0g0SBEnUquIWccVZKh5FhFXe9KuGGMiNFsaqv2xJw"
+  },
+  {
    "term": "bbc persian",
    "traffic": "200+",
    "headline": "",
    "url": "",
    "source": "",
    "picture": ""
-  },
-  {
-   "term": "us bombs iran",
-   "traffic": "1000+",
-   "headline": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
-   "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
-   "source": "The Washington Post",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnMsl2c0__mwDifUqGm_1J_APUn5vg1Zpw5TtuUPrqK5PUxdluy9HcpudL6QE"
-  },
-  {
-   "term": "al jazeera",
-   "traffic": "500+",
-   "headline": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
-   "url": "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31/",
-   "source": "Reuters",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ_ZGTuSeI-bn0DCoj7RNGhepsyGDxUPiACdGi_WuA9UQku11iG3xCggSaR0"
-  },
-  {
-   "term": "united states customs and border protection",
-   "traffic": "500+",
-   "headline": "Trump's immigration crackdown goes beyond the border as legal victories could cement policy legacy",
-   "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
-   "source": "Fox News",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6yKWnK0yGhO-Qs2BcU-xm_OwRMdc2vKsvBS70uoKOqK6KPGpLqrddeCC85UA"
-  },
-  {
-   "term": "aljazeera",
-   "traffic": "500+",
-   "headline": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "source": "The New York Times",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjRXSxVk6wcBEp_s6M_59VdgSk-oWUsdQGaOfuiOHd0JpvY1fcMljM2fFKU48"
-  },
-  {
-   "term": "nascar 2027 schedule track return",
-   "traffic": "2000+",
-   "headline": "NASCAR Cup track returns to the 2027 schedule, after 57-year streak ends",
-   "url": "https://beyondtheflag.com/nascar-cup-track-returns-2027-schedule-after-57-year-streak-ends-01mb7zcb512e",
-   "source": "Beyond the Flag",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIbwX5fATDGYEb47H3av5LeFN0Cmr6CeH1vSUZ-rjVCsp89y75a-8YIgvtHeU"
   }
  ],
- "trends_ent": 4,
- "trends_at": "2027-01-01T23:38+00:00",
+ "trends_ent": 5,
+ "trends_at": "2027-01-01T23:51+00:00",
  "songs": [
   {
    "name": "Choosin' Texas",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2027-01-01T23:38+00:00",
+ "songs_at": "2027-01-01T23:51+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2027-01-01T23:38+00:00"
+ "albums_at": "2027-01-01T23:51+00:00"
 }
