@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "section": "love",
+   "date": "2027-01-01",
+   "image": "img/jojo-engaged-hna-photo-web.jpg",
+   "photo_author": "Photo: PhilipRomano, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘Out: Boyfriend. In: Fiancé’: JoJo Is Engaged to Jazz Pianist Emmet Cohen",
+   "dek": "The “Too Little Too Late” singer closed out 2026 with a ring and a perfect one-liner. What should their first dance be?",
+   "url": "jojo-engaged-emmet-cohen-jazz-pianist-new-years-eve-ring-out-boyfriend-in-fiance.html",
+   "tag": "Love &amp; Family",
+   "byline": "Hollywood News Access",
+   "disclosure": "",
+   "social_image": "img/jojo-engaged-hna-photo-card.jpg",
+   "revenue_angle": "Amazon link (JoJo, The High Road); wedding and jewelry sponsor slots"
+  },
+  {
    "section": "music",
    "date": "2027-01-01",
    "image": "img/swift-rockin-eve-hna-photo-web.jpg",
