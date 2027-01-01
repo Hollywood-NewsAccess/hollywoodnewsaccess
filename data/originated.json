@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "section": "music",
+   "date": "2027-01-01",
+   "image": "img/chappell-roan-second-album-hna-photo-web.jpg",
+   "photo_author": "Photo: Raph_PH, CC BY 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘I’m Happy Again’: Chappell Roan Says Her Second Album Is 80% Written After Two Years of ‘Hell’",
+   "dek": "She wrote to fans from her parents’ dining table in Missouri. 2026 may have been the worst year of her life, she says, and the new songs are fun anyway. Are you ready?",
+   "url": "chappell-roan-second-album-80-percent-written-newsletter-worst-year-happy-again.html",
+   "tag": "Music",
+   "byline": "Hollywood News Access",
+   "disclosure": "",
+   "social_image": "img/chappell-roan-second-album-hna-photo-card.jpg",
+   "revenue_angle": "Amazon links (The Artist’s Way; debut album on vinyl); presale and tour tickets when the album is dated"
+  },
+  {
    "section": "celebrity",
    "date": "2026-12-31",
    "image": "img/kiefer-sutherland-charged-hna-photo-web.jpg",
