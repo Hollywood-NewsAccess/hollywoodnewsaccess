@@ -1,4 +1,19 @@
 {
   "_note": "Date-gated site takeovers. While today falls inside start..end (inclusive, America/Los_Angeles), wire.py renders the banner on the homepage and adds the nav item to every page. The day after 'end' it all disappears on the next hourly run with nobody touching a file. To run a future takeover, add an entry here - nothing else needs editing, and nothing ever needs removing by hand.",
-  "takeovers": []
+  "takeovers": [
+    {
+      "id": "new-year-2027",
+      "start": "2026-12-31",
+      "end": "2027-01-02",
+      "nav_label": "New Year 2027",
+      "banner": "Happy New Year 2027 from Hollywood News Access: watch how Hollywood rang it in",
+      "link": "how-stars-rang-in-2027-andy-cohen-watch-proposal-lainey-wilson-times-square-new-years-eve.html",
+      "carpet": [
+        "HAPPY NEW YEAR",
+        "2027",
+        "HOLLYWOOD NEWS ACCESS",
+        "CHEERS FROM LOS ANGELES"
+      ]
+    }
+  ]
 }
