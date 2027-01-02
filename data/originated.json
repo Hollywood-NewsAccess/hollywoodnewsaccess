@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "section": "celebrity",
+   "date": "2027-01-02",
+   "image": "img/val-chmerkovskiy-intruders-hna-photo-web.jpg",
+   "photo_author": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons",
+   "photo_licence": "CC0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘I Sleep Commando’: ‘DWTS’ Star Val Chmerkovskiy Chased Two Masked Intruders From His Home Naked, and the Cameras Caught It",
+   "dek": "His wife and 3-year-old son were asleep inside. He shared the video himself. What would you do if you heard someone in your house?",
+   "url": "val-chmerkovskiy-chases-masked-intruders-naked-gun-security-video-dwts.html",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "disclosure": "",
+   "social_image": "img/val-chmerkovskiy-intruders-hna-photo-card.jpg",
+   "revenue_angle": "Home security sponsor and affiliate slots; DWTS tour tickets"
+  },
+  {
    "section": "love",
    "date": "2027-01-01",
    "image": "img/evangeline-lilly-hna-photo-web.jpg",
