@@ -2,23 +2,55 @@
  "trends": [
   {
    "term": "abc high potential character departure",
-   "traffic": "100+",
+   "traffic": "200+",
    "headline": "‘High Potential’ Season 3 Cast Shakeup: 1 Star Is Exiting, Several to Return",
    "url": "https://www.imdb.com/news/ni66173446/?ref_=int_nwr_1",
    "source": "IMDb",
    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRThXGx0WuH-j4R2Xo2Id-0n2tq0d5afigTQ10xp5hWubGk_YAJP1Gjkw73wyU"
   },
   {
-   "term": "usa network",
+   "term": "jerry jones",
+   "traffic": "1000+",
+   "headline": "Jerry Jones says Cowboys coach Brian Schottenheimer has 'done an outstanding job'",
+   "url": "https://www.nfl.com/news/jerry-jones-says-cowboys-coach-brian-schottenheimer-has-done-an-outstanding-job",
+   "source": "NFL.com",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4F4dWppRynuxKwYy0CelAtDfFOHtViCJgXad362aYc6TJfWJ_aXSyISZO8C4"
+  },
+  {
+   "term": "fiorentina vs lazio",
+   "traffic": "200+",
+   "headline": "Preview: Fiorentina vs Lazio - prediction, team news, lineups",
+   "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-lazio-prediction-team-news-lineups_612159.html",
+   "source": "Sports Mole",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_UCfdXNLcoMDoKx1kjYkHnuC0ADYxRWF_s79Ei8JdXIvW0_CSNmTkBPZfgbM"
+  },
+  {
+   "term": "clara strack",
    "traffic": "100+",
-   "headline": "MeTV Surges in 2026 Primetime Ratings, Outperforming Major Broadcast and Cable Networks Like The CW, TNT, USA Network, & More",
-   "url": "https://cordcuttersnews.com/metv-surges-in-2026-primetime-ratings-outperforming-major-broadcast-and-cable-networks-like-the-cw-tnt-usa-network-more/",
-   "source": "| Cord Cutters News",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2l4sTJVg5RIv77Y_sA7x3dlu5V-PMTf338ngJIfakFqEoYDb6BVMYOR5zjiY"
+   "headline": "Kentucky 79-59 Florida (Dec 31, 2026) Game Recap",
+   "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401912827",
+   "source": "ESPN",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU5JBNOvKjFHdpMbMEcIu9U2FTyYp2ikt52VobkHbmjIONCqYJNXBlGC8Us1M"
+  },
+  {
+   "term": "jacksonville weather",
+   "traffic": "100+",
+   "headline": "First Alert Weather: Nice weekend ahead with cooler temperatures Sunday",
+   "url": "https://www.yahoo.com/news/weather-news/articles/first-alert-weather-nice-weekend-125619239.html",
+   "source": "Yahoo",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jakCPCMLyBJWw65iESUrYfFrDpetA63UswcEAgF7A9iv6jdZ5FuqkOEb37k"
+  },
+  {
+   "term": "jack hinshelwood",
+   "traffic": "100+",
+   "headline": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
+   "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
+   "source": "BBC",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHr9_b--L5QZIaj4IrgyjyKFtrHLKXx9jhhJJyIm3b403VFtTwEf7vMym-nNI"
   },
   {
    "term": "manchester united standings",
-   "traffic": "100+",
+   "traffic": "200+",
    "headline": "How Mauricio Pochettino has reawakened Marcus Rashford and other Man Utd difference-makers to ease relegation fears",
    "url": "https://www.skysports.com/football/news/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
    "source": "Sky Sports",
@@ -47,42 +79,10 @@
    "url": "https://www.usatoday.com/story/news/politics/2027/01/01/meet-the-pets-120th-congress-lawmakers/93360743007/",
    "source": "USA Today",
    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4zy-jhni-oG1xxzk2orlMVkERZ2O3b5x2O6w3y9WdvnTUrJE5Z5N3dTVxPBs"
-  },
-  {
-   "term": "foxnews",
-   "traffic": "500+",
-   "headline": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
-   "url": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
-   "source": "Fox News",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFWiq7_chpukpQQMrtid9RCmZGyF2ecxSRM4EE0bh0S-HYnWCJoWxkv16jQVQ"
-  },
-  {
-   "term": "charalampos kostoulas",
-   "traffic": "100+",
-   "headline": "Why Babis Kostoulas is the Real Deal",
-   "url": "https://sports.yahoo.com/soccer/articles/why-babis-kostoulas-real-deal-143950169.html",
-   "source": "Yahoo Sports",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRyGABtoYsughFicYmaYB8pmIKs8QMDqAbViW9iAnqdmEI6ps0eJ0yZXfEprI"
-  },
-  {
-   "term": "monica lewinsky",
-   "traffic": "100+",
-   "headline": "Monica Lewinsky gets candid on ‘very dark moments’ nearly 30 years after Bill Clinton affair",
-   "url": "https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair",
-   "source": "Fox News",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViPWk7gZTBOkUwAY4zXboKfJ1ctZqouh_nzxBWR64VrbS_9f2mD5nV5H6KbM"
-  },
-  {
-   "term": "ionq best case scenario 2027",
-   "traffic": "200+",
-   "headline": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
-   "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
-   "source": "The Motley Fool",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm_1dSqoGvoE95Fr7estWOLLgWzh6e3yGyGQUwcOeX9bzWgx57iX-o3q8N2Js"
   }
  ],
- "trends_ent": 2,
- "trends_at": "2027-01-02T13:43+00:00",
+ "trends_ent": 1,
+ "trends_at": "2027-01-02T13:56+00:00",
  "songs": [
   {
    "name": "Choosin' Texas",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2027-01-02T13:43+00:00",
+ "songs_at": "2027-01-02T13:56+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/3c/b2/e63cb2e1-60d4-79fa-942f-6981810fdbd1/cover_4062851391825.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2027-01-02T13:43+00:00"
+ "albums_at": "2027-01-02T13:56+00:00"
 }
