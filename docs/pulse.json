@@ -1,6 +1,14 @@
 {
  "trends": [
   {
+   "term": "megan fox",
+   "traffic": "2000+",
+   "headline": "Sharna Burgess Posts Rare Pics of Brian Austin Green, Megan Fox's Kids",
+   "url": "https://www.eonline.com/videos/2525436995696/sharna-burgess-posts-rare-pics-of-brian-austin-green-megan-foxs-kids",
+   "source": "E! News",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB35qmRmpclRKCoQPWHCx96ETFhxdIB0yTEFp2JH_U99lx-xz1_jTsMZTI33I"
+  },
+  {
    "term": "miles teller",
    "traffic": "500+",
    "headline": "The director of Scarlett Johansson’s new film on how his Jewish heritage has shaped his career",
@@ -10,19 +18,27 @@
   },
   {
    "term": "tom holland",
-   "traffic": "5000+",
-   "headline": "Zendaya Explains Her Decision to ‘Disappear for a Little Bit’ After Busy Run of Projects",
-   "url": "https://people.com/zendaya-details-decision-disappear-little-bit-after-busy-projects-12437585",
-   "source": "People.com",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbf01X8Iu0f9pJP4htoJwaYeugmsWb-VCxOpYlmoFRS9wlVKiUnASb3xOwMC0"
+   "traffic": "2000+",
+   "headline": "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+   "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+   "source": "Variety",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf42B1gAXWOvJyBiorqKRdk--7byH9P8qAExtcHCE0tRC-GfRH3kzTqe0cg0Q"
   },
   {
-   "term": "jessica alba",
-   "traffic": "1000+",
-   "headline": "Jessica Alba’s Ex Cash Warren to Receive Share of Her Acting Pension for Life (Exclusive)",
-   "url": "https://people.com/jessica-alba-ex-cash-warren-to-receive-share-of-her-acting-pension-for-life-exclusive-12438269",
-   "source": "People.com",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyyAtDJ4YkEx8A96-oRGAmbvP-sGS2DEcv_ijM1ef5CCmVjAeYDsi8GMcI8lQ"
+   "term": "paul george",
+   "traffic": "500+",
+   "headline": "Paul George scores the first bucket of the game",
+   "url": "https://www.nba.com/watch/video/paul-george-scores-the-first-bucket-of-the-game-17?plsrc=nba&collection=paul-george",
+   "source": "NBA.com",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTreMnXEe7iJ8EIkWDo_91CXwbt9RdTW7tk01nEbhS3hNyP7icA4K8qzFPARmQ"
+  },
+  {
+   "term": "kit harington",
+   "traffic": "500+",
+   "headline": "Forget ‘Game of Thrones,’ Kit Harington’s Other HBO Drama Proves He’s Perfect for ‘Harry Potter’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/forget-game-thrones-kit-harington-193021346.html",
+   "source": "Yahoo",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN6c-4JZLo3ouZPY-NOYM7iKET9yDSVwNTVlslMavqLYgiCsp8Z8tuIZxiwyw"
   },
   {
    "term": "jaylen brown",
@@ -42,11 +58,19 @@
   },
   {
    "term": "alperen sengun",
-   "traffic": "200+",
+   "traffic": "500+",
    "headline": "Ime Udoka Explains Alperen Şengün’s Leap After Dusty May Praise",
    "url": "https://dallassportsjournal.com/alperen-sengun-point-center-dusty-may-ime-udoka/",
    "source": "Dallas Hoops Journal",
    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIkQYtw5kUmBBoHuJOGTnDH3kQOXyo65bsnMnXnp6OTQtWJgDV2Jc83-nGOVM"
+  },
+  {
+   "term": "jaren jackson jr",
+   "traffic": "200+",
+   "headline": "Jazz Mailbag: Where does Jaren Jackson Jr. fit?",
+   "url": "https://sports.ksl.com/nba/utah-jazz/jazz-mailbag-jaren-jackson-fit/579786",
+   "source": "KSL Sports",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2zD4U90qkBVgfAx64rsd1HMVt8eHHELaa6b7jUiq26LX6zPKjCMxWZpnSl9M"
   },
   {
    "term": "ban cigarettes",
@@ -55,34 +79,10 @@
    "url": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown",
    "source": "Fox News",
    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAnHyV9z5Uqcg-GH9DQaghzuyUwFbVdtm_NSRA-hwgj4fIqO7RUbO50NlMgtI"
-  },
-  {
-   "term": "warriors missed opportunity anthony davis",
-   "traffic": "2000+",
-   "headline": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
-   "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
-   "source": "ESPN",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn47lc0ycSldIuX_Wyqr6ShbY2suj2W0pvV8-gBRh53cHdmFr9x49QkTpYMQE"
-  },
-  {
-   "term": "shia labeouf",
-   "traffic": "500+",
-   "headline": "Emily Blunt explains why Steven Spielberg’s unusual director’s chair doesn’t have his name on it",
-   "url": "https://ew.com/emily-blunt-says-steven-spielberg-director-chair-says-dad-on-it-12429190",
-   "source": "Entertainment Weekly",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4ZexSheJyau66BgcCw5bH2YyPSBmActRgeVq5rw3mdxRaSVG-3oMYiqRdhs"
-  },
-  {
-   "term": "bahrain",
-   "traffic": "500+",
-   "headline": "Bahrain Warns of Potential Incoming Threat",
-   "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/bahrain-warns-of-potential-incoming-threat-pQYjvIR8ICJyd0c0n0HU",
-   "source": "WSJ",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo"
   }
  ],
  "trends_ent": 3,
- "trends_at": "2027-01-02T03:43+00:00",
+ "trends_at": "2027-01-02T03:53+00:00",
  "songs": [
   {
    "name": "Choosin' Texas",
@@ -145,7 +145,7 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg"
   }
  ],
- "songs_at": "2027-01-02T03:43+00:00",
+ "songs_at": "2027-01-02T03:53+00:00",
  "albums": [
   {
    "name": "NITROUS",
@@ -208,5 +208,5 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/100x100bb.jpg"
   }
  ],
- "albums_at": "2027-01-02T03:43+00:00"
+ "albums_at": "2027-01-02T03:53+00:00"
 }
