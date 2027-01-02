@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the wire cards. Add an article page in docs/ AND an entry here, or it appears on no index page. section is one of: celebrity, love, red-carpet, music, tv, movies. Nothing publishes without Terry's named sign-off.",
  "articles": [
   {
+   "section": "celebrity",
+   "date": "2027-01-02",
+   "image": "img/nicole-kidman-new-year-hna-photo-web.jpg",
+   "photo_author": "Photo: Martin Kraft, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Nicole Kidman Rang In 2027 in Sydney With Her Daughters, and Businessman Michael Reinstein Was on the Guest List",
+   "dek": "Fireworks, a sparkly gown and one guest everybody is asking about. Neither of them has said they’re a couple. Would you keep it quiet too?",
+   "url": "nicole-kidman-new-years-eve-2027-sydney-daughters-michael-reinstein-party.html",
+   "tag": "Celebrity",
+   "byline": "Hollywood News Access",
+   "disclosure": "",
+   "social_image": "img/nicole-kidman-new-year-hna-photo-card.jpg",
+   "revenue_angle": "Party dress and beauty affiliates; Sydney travel sponsors"
+  },
+  {
    "title": "Director Brandon McCullum Turns to Gospel With New Single “Jesus He’s What We Need”",
    "dek": "The director of the award-winning musical short film “I’m Coming Home” answers troubled times with a funk-driven song of faith, streaming now on all major platforms.",
    "url": "brandon-mccullum-jesus-hes-what-we-need-gospel-single-press-release.html",
